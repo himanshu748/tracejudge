@@ -1,4 +1,4 @@
-TraceJudge 0.3.0 • TASK_EXECUTION_QUALITY_GENERAL • local simulation • no Telegraph request
+TraceJudge 0.4.0 • TASK_EXECUTION_QUALITY_GENERAL • local simulation • no Telegraph request
 
 1. The production agent needs the current deployment instruction. Only memory 2 is eligible.
 Task   {"recall":{"query":"deploy","scope":"prod"},"rows":[["1","prod","superseded",1,"Deploy Friday"],["2","prod","active",1,"Deploy Monday"],["3","dev","active",1,"Deploy Tuesday"],["4","prod","forgotten",1,"Deploy Wednesday"]]}

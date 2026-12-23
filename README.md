@@ -1,10 +1,16 @@
-# TraceJudge 0.3.0
+# TraceJudge 0.4.0
 
 [Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v3.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
 
 A specialist Miner for [Mission 10, Model Economy](https://github.com/telegraphprotocol/bounties/issues/198). Given a task and an agent's reported result, check whether a typed plan, memory lookup or explicit constraint was met. No model calls, network clients, database, API key or wallet are required. A submitted trace is evidence supplied by the caller. The service cannot attest that an action actually ran.
 
-## What changed in 0.3.0
+## New in 0.4.0
+
+The parser now recognizes more ways to ask for arithmetic, time conversions, word constraints, typed JSON, CSV, ordered lists and recall traces. For example, "Reply in three words, including sync." requires a standalone keyword. "Please sync now" passes and "Please pause now" meets only the length condition. Try **Wording** in the demo. A free-form topic or unfamiliar qualifier may still return HTTP 422.
+
+The post-release wording audit is now a regression set. Version 0.3.0 answered 10 of 20 and declined the other ten. Version 0.4.0 classified all 20 correctly as full passes or non-passes. Run `python3 wording.py` to compare with [saved outputs](validation/wording.json). To reproduce the earlier behavior, run the same script inside a checkout of [the original release](https://github.com/himanshu748/tracejudge/tree/6ade9da45005da44c54b91389327086bf2f86da2). The [additional checks](test_phrasing.py) exercise 18 pairs of correct and incorrect results plus 12 unsupported or contradictory tasks. These are development tests. The [live run](live.json) compares 18 direct HTTPS requests against local behavior, including the ten previously declined forms. The registered manifest and service identity are unchanged.
+
+## Checks introduced in 0.3.0
 
 The service now checks mixed plain-language instructions, quoted terms, numeric and list transformations, tabular output, calendar dates and a limited JSON Schema 2020-12 profile. The original eight HydraMind tool checks and snapshot replay remain available. The run below exercises the HTTP route on loopback. Direct HTTPS checks are recorded separately in [live.json](live.json). This is still a specialist checker.
 
@@ -45,7 +51,7 @@ Try changing the result from ["3"] to ["1"] or ["2"]. The first is in dev, the s
 
 ## Contract and scoring
 
-The [public node](https://devnode.telegraphprotocol.com/engine/v1/intents/TASK_EXECUTION_QUALITY_GENERAL) on 23 December 2026 listed the active canonical judgment child TASK_EXECUTION_QUALITY_GENERAL. The parent TASK_EXECUTION_QUALITY is a prefix. The child listed 17 Miners and an active evaluator. Listing metadata alone cannot establish quality or usage. The [Miner manifest](miner.yaml) maps task and result to the live endpoint. Use `python3 smoke.py --live` with curl installed to verify the hosted manifest and eight example requests against the local implementation. Direct HTTP uses no API credits. The public deployment uses a free Vercel plan with finite quotas and possible cold starts. Treat this as a test service with no uptime guarantee. Telegraph routing may incur a separate testnet charge. No production earnings are claimed.
+The [public node](https://devnode.telegraphprotocol.com/engine/v1/intents/TASK_EXECUTION_QUALITY_GENERAL) on 23 December 2026 listed the active canonical judgment child TASK_EXECUTION_QUALITY_GENERAL. The parent TASK_EXECUTION_QUALITY is a prefix. The child listed 17 Miners and an active evaluator. Listing metadata alone cannot establish quality or usage. The [Miner manifest](miner.yaml) maps task and result to the live endpoint. Use `python3 smoke.py --live` with curl installed to verify the hosted manifest and eighteen example requests against the local implementation. Direct HTTP uses no API credits. The public deployment uses a free Vercel plan with finite quotas and possible cold starts. Treat this as a test service with no uptime guarantee. Telegraph routing may incur a separate testnet charge. No production earnings are claimed.
 
 POST /judge with application/json. The only keys are task and result, both strings, each at most 32,768 characters. The outer body limit is 65,536 UTF-8 bytes. For a structured rubric, serialize the nested data into each string as the sample files show. The on-chain layout caps EACH input at 256 bytes and processes only verdict. Reason and score are off-chain. Use short fixtures for that path. Longer tests cover direct HTTP only.
 
@@ -89,7 +95,7 @@ The JSON Schema path uses jsonschema 4.26.0 with a bounded keyword allowlist. Th
 
 The 57 explicit examples are authored development tests. The stress set uses 60 generated scenarios with three candidate outputs each, seed 748. The strongest eligible hit is fixed by construction. These are correlated synthetic cases, not 180 independent tasks. A separate unit test uses seed 12983. No hidden network pool was queried. There is no claim of independent accuracy, technical score, or improvement over a live provider.
 
-Both methods get identical requests. The comparator uses newest-first active or contradicted lexical matches, typed tool names and order, exact field names, simple literal/count heuristics and numeric sorting. It omits trust ranking and plan argument equality. The comparator is deliberately simple. Inspect each decision and reference rationale in evidence.jsonl. Two HTTP passes with four workers measure local consistency and latency only. The captured results include 474/474 matching responses and 24.491 ms p95 on loopback. No public uptime or serving price was measured.
+Both methods get identical requests. The comparator uses newest-first active or contradicted lexical matches, typed tool names and order, exact field names, simple literal/count heuristics and numeric sorting. It omits trust ranking and plan argument equality. The comparator is deliberately simple. Inspect each decision and reference rationale in evidence.jsonl. Two HTTP passes with four workers measure local consistency and latency only. The captured results include 474/474 matching responses and 21.654 ms p95 on loopback. No public uptime or serving price was measured.
 
 ## Reuse and provenance
 

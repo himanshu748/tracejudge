@@ -1,6 +1,6 @@
 {
   "base": "https://tracejudge-hydra.vercel.app",
-  "started_utc": "2026-12-23T03:35:03.784002+00:00",
+  "started_utc": "2026-12-23T04:57:59.948012+00:00",
   "manifest_sha256": "d32fbf68892dc1abf373d4b14603a2b41454d6767051e0a171f70eb794c02067",
   "transport": "Direct HTTPS. No Telegraph routing or debit.",
   "rows": [
@@ -15,7 +15,7 @@
         "reason": "Scoped recall and rank match",
         "score": 10
       },
-      "ms": 6345
+      "ms": 4000
     },
     {
       "request": {
@@ -28,7 +28,7 @@
         "reason": "Memory outside the requested scope",
         "score": 0
       },
-      "ms": 6276
+      "ms": 4022
     },
     {
       "request": {
@@ -41,7 +41,7 @@
         "reason": "Only 2/3 ordered steps completed",
         "score": 6.666667
       },
-      "ms": 6287
+      "ms": 4403
     },
     {
       "request": {
@@ -54,7 +54,7 @@
         "reason": "1/2 fields present and correctly typed",
         "score": 5.0
       },
-      "ms": 3846
+      "ms": 3036
     },
     {
       "request": {
@@ -67,7 +67,7 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 3923
+      "ms": 3269
     },
     {
       "request": {
@@ -78,7 +78,7 @@
       "response": {
         "error": "Unsupported or inconsistent task clauses"
       },
-      "ms": 3886
+      "ms": 2903
     },
     {
       "request": {
@@ -91,7 +91,7 @@
         "reason": "JSON constraint failed: type",
         "score": 0
       },
-      "ms": 3884
+      "ms": 3124
     },
     {
       "request": {
@@ -104,7 +104,137 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 3785
+      "ms": 2846
+    },
+    {
+      "request": {
+        "task": "What is the median of 7, 91, 4 and 3?",
+        "result": "5.5"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Exact numeric result matches",
+        "score": 10
+      },
+      "ms": 2858
+    },
+    {
+      "request": {
+        "task": "Express three quarters of an hour in seconds.",
+        "result": "45 seconds"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Computed value differs from the result",
+        "score": 0
+      },
+      "ms": 5059
+    },
+    {
+      "request": {
+        "task": "Reply in three words, including sync.",
+        "result": "Please pause now"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "partially_satisfies",
+        "reason": "Failed clauses 2",
+        "score": 5.0
+      },
+      "ms": 5207
+    },
+    {
+      "request": {
+        "task": "Give three integer IDs as JSON, in an array.",
+        "result": "[6,false,9]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "JSON constraint failed: type",
+        "score": 0
+      },
+      "ms": 5023
+    },
+    {
+      "request": {
+        "task": "Respond with only two fields, name as text and level as an integer, in JSON.",
+        "result": "{\"name\":\"Lou\",\"level\":4}"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Exact field set and declared JSON types match",
+        "score": 10
+      },
+      "ms": 5147
+    },
+    {
+      "request": {
+        "task": "Make a two-row CSV inventory with columns sku and stock.",
+        "result": "sku,stock\nP4,1"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "CSV data row count mismatch",
+        "score": 0
+      },
+      "ms": 5184
+    },
+    {
+      "request": {
+        "task": "Output [7,5,5,0] as a nondecreasing JSON list. Preserve repeats.",
+        "result": "[0,5,7]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Failed clauses 1",
+        "score": 0.0
+      },
+      "ms": 5013
+    },
+    {
+      "request": {
+        "task": "Call recall in alpha with query quota. Return the ordered call trace.",
+        "result": "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"alpha\",\"query\":\"quota\"}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "All typed calls match the required sequence and arguments",
+        "score": 10
+      },
+      "ms": 3265
+    },
+    {
+      "request": {
+        "task": "Add 0.05 to 0.2 and return the result.",
+        "result": "0.25"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Exact numeric result matches",
+        "score": 10
+      },
+      "ms": 3200
+    },
+    {
+      "request": {
+        "task": "The answer must be a JSON object containing sku.",
+        "result": "{}"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "JSON constraint failed: required",
+        "score": 0
+      },
+      "ms": 3206
     }
   ]
 }

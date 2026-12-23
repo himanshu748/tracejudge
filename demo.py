@@ -14,7 +14,7 @@ SCENES = [
     ('rules/drop','A correctly sorted list can still lose a value.'),
 ]
 if __name__=='__main__':
-    print("TraceJudge 0.3.0 •", INTENT, "• local simulation • no Telegraph request")
+    print("TraceJudge 0.4.0 •", INTENT, "• local simulation • no Telegraph request")
     index={c['label']:c for c in examples()}
     with local() as port:
         for i,(label,explanation) in enumerate(SCENES,1):

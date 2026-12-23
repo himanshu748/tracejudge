@@ -25,6 +25,8 @@ if __name__=='__main__':
     assert doc == Path('miner.yaml').read_bytes()
     requests=[json.loads(Path(f+'.json').read_text()) for f in ['recall-current','recall-foreign','trace-partial','fields-bool']]
     requests.extend([dict(task=t,result=r) for t,r in [('Return the median of [4,12,9].','9'),('Write a beautiful essay','Draft'),('Return a JSON array of exactly 2 integers.', '[4,true]'),('Convert 2.5 hours to minutes.','150 minutes')]])
+    from wording import cases
+    requests.extend(dict(task=t,result=r) for t,r,_ in cases[1::2])
     with ThreadPoolExecutor(3) as pool:
         rows=list(pool.map(run,requests))
     print(json.dumps(dict(base=BASE,started_utc=stamp,manifest_sha256=hashlib.sha256(doc).hexdigest(),transport='Direct HTTPS. No Telegraph routing or debit.',rows=rows),indent=2))

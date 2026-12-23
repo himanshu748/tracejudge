@@ -27,7 +27,7 @@ def parse_rules(text):
         if m:
             rules.append(('count',m[1].lower(),int(m[2]),m[3].lower().rstrip('s')))
             continue
-        m = re.fullmatch(r'(?i:(start with|end with|include|exclude|return exactly|output exactly)) ("(?:[^"\\]|\\.)*")',c)
+        m = re.fullmatch(r'(?i:(start with|end with|include word|exclude word|include|exclude|return exactly|output exactly)) ("(?:[^"\\]|\\.)*")',c)
         if m:
             try:
                 value=json.loads(m[2])
@@ -90,6 +90,9 @@ def matches(rule, result):
         return result.startswith(target)
     if op=='end with':
         return result.endswith(target)
+    if op in ('include word','exclude word'):
+        present=bool(re.search(r'(?<![\w-])'+re.escape(target)+r'(?![\w-])',result))
+        return present if op=='include word' else not present
     if op=='include':
         return target in result
     if op=='exclude':

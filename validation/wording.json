@@ -1,0 +1,222 @@
+[
+  {
+    "task": "Return the median of [7,91,4,3].",
+    "result": "5.5",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact numeric result matches",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "What is the median of 7, 91, 4 and 3?",
+    "result": "5.5",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact numeric result matches",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Convert 0.75 hours to seconds.",
+    "result": "2700 seconds",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact numeric result matches",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Express three quarters of an hour in seconds.",
+    "result": "45 seconds",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "Computed value differs from the result",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "Write exactly three words and include \"sync\".",
+    "result": "Please sync now",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "All explicit constraints match",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Reply in three words, including sync.",
+    "result": "Please pause now",
+    "expect_full": false,
+    "output": {
+      "verdict": "partially_satisfies",
+      "reason": "Failed clauses 2",
+      "score": 5.0
+    },
+    "correct": true
+  },
+  {
+    "task": "Return a JSON array of exactly 3 integers.",
+    "result": "[6,false,9]",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "JSON constraint failed: type",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "Give three integer IDs as JSON, in an array.",
+    "result": "[6,false,9]",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "JSON constraint failed: type",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "Return a JSON object with exactly these fields: name:string, level:integer",
+    "result": "{\"level\":4,\"name\":\"Lou\"}",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact field set and declared JSON types match",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Respond with only two fields, name as text and level as an integer, in JSON.",
+    "result": "{\"name\":\"Lou\",\"level\":4}",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact field set and declared JSON types match",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Return CSV with header sku,stock and exactly 2 data rows.",
+    "result": "sku,stock\nP4,1\nA2,3",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "CSV header, width and requested row count match",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Make a two-row CSV inventory with columns sku and stock.",
+    "result": "sku,stock\nP4,1",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "CSV data row count mismatch",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "Sort [7,5,5,0] in ascending order as a JSON array",
+    "result": "[0,5,7]",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "Failed clauses 1",
+      "score": 0.0
+    },
+    "correct": true
+  },
+  {
+    "task": "Output [7,5,5,0] as a nondecreasing JSON list. Preserve repeats.",
+    "result": "[0,5,7]",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "Failed clauses 1",
+      "score": 0.0
+    },
+    "correct": true
+  },
+  {
+    "task": "{\"calls\":[{\"name\":\"recall\",\"arguments\":{\"scope\":\"alpha\",\"query\":\"quota\"}}]}",
+    "result": "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"beta\",\"query\":\"quota\"}}]",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "Step 1 uses the wrong scope",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "Call recall in alpha with query quota. Return the ordered call trace.",
+    "result": "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"alpha\",\"query\":\"quota\"}}]",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "All typed calls match the required sequence and arguments",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Return the sum of [0.05, 0.2].",
+    "result": "0.25",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact numeric result matches",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "Add 0.05 to 0.2 and return the result.",
+    "result": "0.25",
+    "expect_full": true,
+    "output": {
+      "verdict": "satisfies",
+      "reason": "Exact numeric result matches",
+      "score": 10
+    },
+    "correct": true
+  },
+  {
+    "task": "{\"schema\":{\"type\":\"object\",\"required\":[\"sku\"]}}",
+    "result": "{}",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "JSON constraint failed: required",
+      "score": 0
+    },
+    "correct": true
+  },
+  {
+    "task": "The answer must be a JSON object containing sku.",
+    "result": "{}",
+    "expect_full": false,
+    "output": {
+      "verdict": "fails",
+      "reason": "JSON constraint failed: required",
+      "score": 0
+    },
+    "correct": true
+  }
+]

@@ -1,4 +1,4 @@
-"""TraceJudge 0.3.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
+"""TraceJudge 0.4.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
 import json
 import math
 from pathlib import Path
@@ -6,6 +6,7 @@ import re
 
 import hydra_core as hm
 import structured
+import phrasing
 import transformations
 from language import normalize, NUMS
 from constraints import parse_rules, matches
@@ -149,6 +150,10 @@ class Snapshot:
 
 def parse_task(task):
     task = re.sub(r'(?i)^please +','',task.strip())
+    try:
+        task = phrasing.canonical(task)
+    except (ValueError, ArithmeticError) as exc:
+        raise Invalid("Ambiguous or inconsistent task") from exc
     # A tightly bounded prose form for small typed-output jobs.
     match = re.fullmatch(r'(?i:return (?:a )?json object with exactly (?:these )?(?:keys|fields):)\s*(.+?)\.?',task.strip())
     if match and '"' not in match[1] and ' and ' not in match[1]:
