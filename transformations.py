@@ -93,7 +93,11 @@ def grade(kind, spec, raw):
         return False,'Expected a matching ordered JSON array'
     value,unit = spec
     m = re.fullmatch(rf'({NUMBER}|[+-]?[0-9]{{1,48}}/[1-9][0-9]{{0,47}})(?: +([A-Za-z]+))?',raw.strip())
-    if not m or (m[2] and m[2].lower().removesuffix('s')!=unit):
+    symbol = m[2] if m else None
+    aliases={'s':'second','sec':'second','min':'minute','h':'hour','hr':'hour','ms':'millisecond'}
+    if symbol:
+        symbol=aliases.get(symbol,symbol.lower().removesuffix('s'))
+    if not m or (m[2] and symbol!=unit):
         return False,'Unrecognized numeric output or unexpected unit'
     if Fraction(m[1])!=value:
         return False,'Computed value differs from the result'

@@ -1,4 +1,4 @@
-"""TraceJudge 0.4.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
+"""TraceJudge 0.5.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
 import json
 import math
 from pathlib import Path
@@ -7,6 +7,7 @@ import re
 import hydra_core as hm
 import structured
 import phrasing
+import exchange
 import transformations
 from language import normalize, NUMS
 from constraints import parse_rules, matches
@@ -87,7 +88,7 @@ def validate_call(name, args):
                   all(isinstance(x, str) and x.strip() and len(x)<=256 for x in v),
                   "Invalid reference list")
             if k == 'derived_from':
-                check(all(re.fullmatch('[0-9]+', x) and int(x)<2**63 for x in v),
+                check(all(re.fullmatch('[0-9]{1,19}', x) and int(x)<2**63 for x in v),
                       "Invalid source ID")
         else:
             raise Invalid("Unsupported argument type")
@@ -180,6 +181,8 @@ def parse_task(task):
         return 'rules', checks
     spec = strict(task)
     check(isinstance(spec,dict))
+    if set(spec)=={'mcp'}:
+        return 'mcp', exchange.plan(spec['mcp'],calls,check)
     if set(spec)=={'calls'}:
         return 'calls', calls(spec['calls'])
     if set(spec)=={'recall','rows'}:
@@ -191,6 +194,8 @@ def parse_task(task):
 
 
 def compare(kind, ref, got):
+    if kind=='mcp':
+        return exchange.compare(ref,got,calls,check,answer)
     if kind=='fields':
         types = {'string':(str,), 'number':(int,float), 'boolean':(bool,),
                  'integer':(int,), 'array':(list,), 'object':(dict,)}

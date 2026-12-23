@@ -1,0 +1,77 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "query": "dispatch",
+        "scope": "prod"
+      },
+      "name": "recall"
+    }
+  },
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "[\"81\"]",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "id": 3,
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "query": "dispatch",
+        "scope": "dev"
+      },
+      "name": "recall"
+    }
+  },
+  {
+    "id": 3,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "[\"82\"]",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "id": 4,
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "arguments": {
+        "query": "dispatch",
+        "scope": "unavailable"
+      },
+      "name": "recall"
+    }
+  },
+  {
+    "id": 4,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "Scope unavailable",
+          "type": "text"
+        }
+      ],
+      "isError": true
+    }
+  }
+]

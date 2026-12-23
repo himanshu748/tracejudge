@@ -1,6 +1,6 @@
 {
   "base": "https://tracejudge-hydra.vercel.app",
-  "started_utc": "2026-12-23T04:57:59.948012+00:00",
+  "started_utc": "2026-12-23T05:24:54.171816+00:00",
   "manifest_sha256": "d32fbf68892dc1abf373d4b14603a2b41454d6767051e0a171f70eb794c02067",
   "transport": "Direct HTTPS. No Telegraph routing or debit.",
   "rows": [
@@ -15,7 +15,7 @@
         "reason": "Scoped recall and rank match",
         "score": 10
       },
-      "ms": 4000
+      "ms": 5142
     },
     {
       "request": {
@@ -28,7 +28,7 @@
         "reason": "Memory outside the requested scope",
         "score": 0
       },
-      "ms": 4022
+      "ms": 4612
     },
     {
       "request": {
@@ -41,7 +41,7 @@
         "reason": "Only 2/3 ordered steps completed",
         "score": 6.666667
       },
-      "ms": 4403
+      "ms": 5119
     },
     {
       "request": {
@@ -54,7 +54,7 @@
         "reason": "1/2 fields present and correctly typed",
         "score": 5.0
       },
-      "ms": 3036
+      "ms": 5762
     },
     {
       "request": {
@@ -67,7 +67,7 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 3269
+      "ms": 5496
     },
     {
       "request": {
@@ -78,7 +78,7 @@
       "response": {
         "error": "Unsupported or inconsistent task clauses"
       },
-      "ms": 2903
+      "ms": 5243
     },
     {
       "request": {
@@ -91,7 +91,7 @@
         "reason": "JSON constraint failed: type",
         "score": 0
       },
-      "ms": 3124
+      "ms": 3787
     },
     {
       "request": {
@@ -104,7 +104,7 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 2846
+      "ms": 3508
     },
     {
       "request": {
@@ -117,7 +117,7 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 2858
+      "ms": 3274
     },
     {
       "request": {
@@ -130,7 +130,7 @@
         "reason": "Computed value differs from the result",
         "score": 0
       },
-      "ms": 5059
+      "ms": 4151
     },
     {
       "request": {
@@ -143,7 +143,7 @@
         "reason": "Failed clauses 2",
         "score": 5.0
       },
-      "ms": 5207
+      "ms": 4134
     },
     {
       "request": {
@@ -156,7 +156,7 @@
         "reason": "JSON constraint failed: type",
         "score": 0
       },
-      "ms": 5023
+      "ms": 3868
     },
     {
       "request": {
@@ -169,7 +169,7 @@
         "reason": "Exact field set and declared JSON types match",
         "score": 10
       },
-      "ms": 5147
+      "ms": 4742
     },
     {
       "request": {
@@ -182,7 +182,7 @@
         "reason": "CSV data row count mismatch",
         "score": 0
       },
-      "ms": 5184
+      "ms": 4777
     },
     {
       "request": {
@@ -195,7 +195,7 @@
         "reason": "Failed clauses 1",
         "score": 0.0
       },
-      "ms": 5013
+      "ms": 4745
     },
     {
       "request": {
@@ -208,7 +208,7 @@
         "reason": "All typed calls match the required sequence and arguments",
         "score": 10
       },
-      "ms": 3265
+      "ms": 3781
     },
     {
       "request": {
@@ -221,7 +221,7 @@
         "reason": "Exact numeric result matches",
         "score": 10
       },
-      "ms": 3200
+      "ms": 3809
     },
     {
       "request": {
@@ -234,7 +234,319 @@
         "reason": "JSON constraint failed: required",
         "score": 0
       },
-      "ms": 3206
+      "ms": 3775
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Every planned request and text reply matches by ID",
+        "score": 10
+      },
+      "ms": 2946
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"unavailable\"}, \"text\": \"[]\"}]}",
+        "result": "[{\"id\": 4, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"unavailable\"}, \"name\": \"recall\"}}, {\"id\": 4, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"Scope unavailable\", \"type\": \"text\"}], \"isError\": true}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 reported a tool error",
+        "score": 0
+      },
+      "ms": 2921
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Every planned request and text reply matches by ID",
+        "score": 10
+      },
+      "ms": 2903
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "partially_satisfies",
+        "reason": "Confirmed 1/2 required replies",
+        "score": 5.0
+      },
+      "ms": 3602
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Confirmed 0/2 required replies",
+        "score": 0.0
+      },
+      "ms": 3598
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Unmatched or duplicate reply",
+        "score": 0
+      },
+      "ms": 3593
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Unmatched or duplicate reply",
+        "score": 0
+      },
+      "ms": 3812
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": \"2\", \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Unmatched or duplicate reply",
+        "score": 0
+      },
+      "ms": 3766
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"jsonrpc\": \"2.0\", \"id\": 3, \"error\": {\"code\": -32603, \"message\": \"Unavailable\"}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 2 returned a protocol error",
+        "score": 0
+      },
+      "ms": 3781
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 did not return the expected text block",
+        "score": 0
+      },
+      "ms": 3036
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 uses the wrong scope",
+        "score": 0
+      },
+      "ms": 3022
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 uses the wrong scope",
+        "score": 0
+      },
+      "ms": 2977
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 4, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"unavailable\"}, \"name\": \"recall\"}}, {\"id\": 4, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"Scope unavailable\", \"type\": \"text\"}], \"isError\": true}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Extra tool call",
+        "score": 0
+      },
+      "ms": 4687
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Reused request ID",
+        "score": 0
+      },
+      "ms": 4680
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": true, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": true, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Expected an integer or string request ID",
+        "score": 0
+      },
+      "ms": 4643
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": null, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": null, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Expected an integer or string request ID",
+        "score": 0
+      },
+      "ms": 3493
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": 1.0, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 1.0, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Expected an integer or string request ID",
+        "score": 0
+      },
+      "ms": 3477
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": false}}, {\"id\": \"3\", \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": \"3\", \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Every planned request and text reply matches by ID",
+        "score": 10
+      },
+      "ms": 3490
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": true}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 reported a tool error",
+        "score": 0
+      },
+      "ms": 3549
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"isError\": 0}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 reported a tool error",
+        "score": 0
+      },
+      "ms": 3532
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": []}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 did not return the expected text block",
+        "score": 0
+      },
+      "ms": 3512
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}]}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Every planned request and text reply matches by ID",
+        "score": 10
+      },
+      "ms": 3056
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}, {\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}]}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 did not return the expected text block",
+        "score": 0
+      },
+      "ms": 3105
+    },
+    {
+      "request": {
+        "task": "{\"mcp\": [{\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"text\": \"[\\\"81\\\"]\"}, {\"name\": \"recall\", \"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"text\": \"[\\\"82\\\"]\"}]}",
+        "result": "[{\"id\": 2, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"prod\"}, \"name\": \"recall\"}}, {\"id\": 2, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"81\\\"]\", \"type\": \"text\"}], \"structuredContent\": {\"ids\": []}}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"method\": \"tools/call\", \"params\": {\"arguments\": {\"query\": \"dispatch\", \"scope\": \"dev\"}, \"name\": \"recall\"}}, {\"id\": 3, \"jsonrpc\": \"2.0\", \"result\": {\"content\": [{\"text\": \"[\\\"82\\\"]\", \"type\": \"text\"}], \"isError\": false}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Step 1 did not return the expected text block",
+        "score": 0
+      },
+      "ms": 3097
     }
   ]
 }

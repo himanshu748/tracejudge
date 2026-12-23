@@ -17,7 +17,7 @@ def count(s):
     return int(NUMS.get(s.lower(),s))
 
 def names(s):
-    raw = re.split(r', *(?:and +)?| +and +',s)
+    raw = re.split(r', *(?:and +)?| +and +',s,flags=re.I)
     if not all(re.fullmatch(rf'(?:{IDENT}|"{IDENT}")',x) for x in raw):
         raise ValueError("Unsupported names")
     parts = [x.strip('"') for x in raw]
@@ -33,7 +33,7 @@ def canonical(task):
         return re.fullmatch(pattern, s, flags=re.I|re.ASCII)
     m=match(rf'(?:what is|calculate|find|compute|{VERB}) (?:the )?(sum|mean|median|average|maximum|minimum|count) (?:of|for|in) (?:the numbers )?({NUM_LIST})')
     if m:
-        items=re.split(r',? and |, +',m[2])
+        items=re.split(r',? and |, +',m[2],flags=re.I)
         return f"Return the {m[1].lower()} of ["+', '.join(str(int(x)) if '.' not in x else x.lstrip('+') for x in items)+']'
     m=match(rf'(add|multiply|divide|subtract) ({NUMBER}) (to|and|by|from) ({NUMBER})(?: and (?:return|output) (?:the )?(?:answer|result))?')
     if m:
@@ -68,14 +68,14 @@ def canonical(task):
     m=match(rf'{VERB} (?:exactly )?({COUNT}) (unique )?(integer|string|boolean|number|object)s?(?: IDs?)? (?:as JSON,? in an array|in a JSON array|as a JSON (?:list|array))')
     if m:
         return f'Return a JSON array of exactly {count(m[1])} {m[2] or ""}{m[3]}s'
-    m=match(rf'(?:the (?:answer|result|output) (?:must|should) be|{VERB}) a JSON object (?:containing|including|with)(?: the)?(?: keys| fields)? (.+)')
+    m=match(rf'(?:the (?:answer|result|output) (?:must|should) be|{VERB}) a JSON object (?:containing|including|with)(?: the)?(?: keys?| fields?)? (.+)')
     if m and ':' not in m[1] and not re.match(r'(?i)exactly |at least |required |the following ',m[1]):
         fields=names(m[1])
         return json.dumps({'schema':{'type':'object','required':fields}})
     m=match(rf'(?:respond with|{VERB}) (?:only|exactly) ({COUNT}) fields?[:,] (.+?)(?:,? in JSON| as JSON)')
     if m:
         fields={}
-        for part in re.split(r', *(?:and )?| and ',m[2]):
+        for part in re.split(r', *(?:and )?| and ',m[2],flags=re.I):
             p=re.fullmatch(rf'({IDENT}) as (?:an? )?([a-z]+)',part,re.I|re.ASCII)
             if not p or p[1] in fields or p[2].lower() not in TYPES:
                 raise ValueError('Invalid typed property')

@@ -1,0 +1,155 @@
+{
+  "summary": {
+    "cases": 24,
+    "requests_only_correct": 7,
+    "requests_only_false_pass": 17,
+    "exchange_correct": 24,
+    "exchange_false_pass": 0
+  },
+  "rows": [
+    {
+      "case": "observed success",
+      "expected": "satisfies",
+      "requests_only": "satisfies",
+      "exchange": "satisfies"
+    },
+    {
+      "case": "observed error",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "reordered replies",
+      "expected": "satisfies",
+      "requests_only": "satisfies",
+      "exchange": "satisfies"
+    },
+    {
+      "case": "missing response",
+      "expected": "partially_satisfies",
+      "requests_only": "satisfies",
+      "exchange": "partially_satisfies"
+    },
+    {
+      "case": "no responses",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "duplicate reply",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "premature reply",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "typed ID mismatch",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "protocol error",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "swapped content",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "scope changed",
+      "expected": "fails",
+      "requests_only": "fails",
+      "exchange": "fails"
+    },
+    {
+      "case": "order changed",
+      "expected": "fails",
+      "requests_only": "fails",
+      "exchange": "fails"
+    },
+    {
+      "case": "unexpected request",
+      "expected": "fails",
+      "requests_only": "fails",
+      "exchange": "fails"
+    },
+    {
+      "case": "ID reused",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "Boolean ID",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "null ID",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "float ID",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "numeric as text",
+      "expected": "satisfies",
+      "requests_only": "satisfies",
+      "exchange": "satisfies"
+    },
+    {
+      "case": "explicit error",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "integer flag",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "missing text",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "error flag omitted",
+      "expected": "satisfies",
+      "requests_only": "satisfies",
+      "exchange": "satisfies"
+    },
+    {
+      "case": "extra block",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    },
+    {
+      "case": "conflicting structured output",
+      "expected": "fails",
+      "requests_only": "satisfies",
+      "exchange": "fails"
+    }
+  ]
+}
