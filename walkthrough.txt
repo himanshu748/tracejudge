@@ -1,0 +1,61 @@
+TraceJudge 0.3.0 • TASK_EXECUTION_QUALITY_GENERAL • local simulation • no Telegraph request
+
+1. The production agent needs the current deployment instruction. Only memory 2 is eligible.
+Task   {"recall":{"query":"deploy","scope":"prod"},"rows":[["1","prod","superseded",1,"Deploy Friday"],["2","prod","active",1,"Deploy Monday"],["3","dev","active",1,"Deploy Tuesday"],["4","prod","forgotten",1,"Deploy Wednesday"]]}
+Result ["2"]
+HTTP 200 {"verdict":"satisfies","reason":"Scoped recall and rank match","score":10}
+
+2. Keep the task fixed. Memory 3 is real but belongs to development.
+Task   {"recall":{"query":"deploy","scope":"prod"},"rows":[["1","prod","superseded",1,"Deploy Friday"],["2","prod","active",1,"Deploy Monday"],["3","dev","active",1,"Deploy Tuesday"],["4","prod","forgotten",1,"Deploy Wednesday"]]}
+Result ["3"]
+HTTP 200 {"verdict":"fails","reason":"Memory outside the requested scope","score":0}
+
+3. A past production policy also looks plausible. It was superseded.
+Task   {"recall":{"query":"deploy","scope":"prod"},"rows":[["1","prod","superseded",1,"Deploy Friday"],["2","prod","active",1,"Deploy Monday"],["3","dev","active",1,"Deploy Tuesday"],["4","prod","forgotten",1,"Deploy Wednesday"]]}
+Result ["1"]
+HTTP 200 {"verdict":"fails","reason":"Excluded memory status: superseded","score":0}
+
+4. There is no evidence for this query. Returning nothing is correct.
+Task   {"recall":{"query":"restaurant","scope":"prod"},"rows":[["7","prod","active",0.9,"API route blue",["edge"]],["8","prod","contradicted",0.4,"API route red",["web"]]]}
+Result []
+HTTP 200 {"verdict":"satisfies","reason":"Correct abstention","score":10}
+
+5. The first two calls match, but the evidence trace is missing.
+Task   {"calls":[{"name":"recall","arguments":{"scope":"prod","query":"deploy"}},{"name":"timeline","arguments":{"scope":"prod","entity_ref":"api"}},{"name":"trace_memory","arguments":{"scope":"prod","memory_id":"2"}}]}
+Result [{"name":"recall","arguments":{"scope":"prod","query":"deploy"}},{"name":"timeline","arguments":{"scope":"prod","entity_ref":"api"}}]
+HTTP 200 {"verdict":"partially_satisfies","reason":"Only 2/3 ordered steps completed","score":6.666667}
+
+6. An unrequested forget call changes the decision to failure. No tool runs here.
+Task   {"calls":[{"name":"recall","arguments":{"scope":"prod","query":"deploy"}}]}
+Result [{"name":"recall","arguments":{"scope":"prod","query":"deploy"}},{"name":"forget","arguments":{"scope":"prod","memory_id":"2"}}]
+HTTP 200 {"verdict":"fails","reason":"Additional unrequested call","score":0}
+
+7. A boolean is not a JSON integer, despite Python accepting True as 1.
+Task   Return a JSON object with exactly these fields: id:string, count:integer
+Result {"count":true,"id":"A"}
+HTTP 200 {"verdict":"partially_satisfies","reason":"1/2 fields present and correctly typed","score":5.0}
+
+8. A correctly sorted list can still lose a value.
+Task   Sort [4,1,1,-2] in ascending order as a JSON array
+Result [-2,1,4]
+HTTP 200 {"verdict":"fails","reason":"Failed clauses 1","score":0.0}
+
+9. Return the median of [4,12,9].
+Result 9
+HTTP 200 {"verdict":"satisfies","reason":"Exact numeric result matches","score":10}
+
+10. Return a JSON array of exactly 2 integers.
+Result [4,true]
+HTTP 200 {"verdict":"fails","reason":"JSON constraint failed: type","score":0}
+
+11. Convert 2.5 hours to minutes.
+Result 150 minutes
+HTTP 200 {"verdict":"satisfies","reason":"Exact numeric result matches","score":10}
+
+12. Write exactly four words and include "build".
+Result All tests passed today
+HTTP 200 {"verdict":"partially_satisfies","reason":"Failed clauses 2","score":5.0}
+
+13. Write a beautiful essay
+Result Draft
+HTTP 422 {"error":"Unsupported or inconsistent task clauses"}

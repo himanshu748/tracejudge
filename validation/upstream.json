@@ -1,0 +1,31 @@
+{
+  "repo": "json-schema-org/JSON-Schema-Test-Suite",
+  "commit": "5010d028b8ad1ae1cce4ee85e495730cd38f374a",
+  "git_blobs": {
+    "LICENSE": "c28adbadd9114a30a302fef37c3d14f490645c1c",
+    "minimum.json": "b328c48628c2db3d56d773148a1bee4ad6743517",
+    "required.json": "99de42ebbb20bf318c4f1647bc86d7066114bcee",
+    "maximum.json": "13ba8ab14514fec664398745064732370ae3059c",
+    "type.json": "047df63b16e6b1947b306235af3bd3bb39af8622",
+    "maxItems.json": "61ae8fa20805320f00376b519450748992049f50",
+    "maxLength.json": "7edec23b5dc04cdfb2c442a51b23d6b42e0f3a82",
+    "minLength.json": "da44396da8cf43b8dab47dfb6b912140495090aa",
+    "items.json": "d205740fa63599811aaa719952eaf11696b55255",
+    "minItems.json": "34aab8cbec249dc58c5cf537577d0eeb3969669e",
+    "additionalProperties.json": "338c4eb5e1cfcd8384d383624c0330e9a0f29aa3",
+    "maxProperties.json": "3d44c62b68eca3fe62b89b1313e76aa58c4b8cf0",
+    "properties.json": "164069b77544c3c523926ca6ee5e953cadac89f5",
+    "minProperties.json": "84262cd488644aa5ebb87ccd74a74b689467c09a",
+    "enum.json": "f573711601f59d442a5d436fa4850ad2a11eb7d9",
+    "dependentRequired.json": "04813d1da6ef816631f4c390ed5eb53e94a2906b",
+    "contains.json": "e4401820e63fb8f9c46627487eec0790022dd6cf",
+    "const.json": "c74c1278e3de9fd50a4b912ac880b03ee65f1043",
+    "uniqueItems.json": "9ec9e85fbb57c893278bb96a1ea0396685809adf",
+    "anyOf.json": "46630035e2fde1fdf2ed6187b14ba76a8f094040",
+    "boolean_schema.json": "fd4d6a5ff48eefbda94f2f20a35ca13e58c49abe",
+    "oneOf.json": "3fafa8f4b476718a4b93e8fcc19dcc13b1e9f92d",
+    "not.json": "6cabf02c88559e72192c99d0b222596873836c2e",
+    "allOf.json": "8d25f3fa54601f6f5b1d6037bc251a59245b23a5",
+    "if-then-else.json": "6f3f9d3d8f8afc154b72635c8fc09664876e19d9"
+  }
+}

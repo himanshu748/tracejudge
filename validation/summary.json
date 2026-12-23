@@ -1,0 +1,52 @@
+{
+  "text": {
+    "v1": {
+      "abstain": 20,
+      "true_accept": 2,
+      "true_reject": 2
+    },
+    "v2": {
+      "true_accept": 12,
+      "true_reject": 12
+    }
+  },
+  "data": {
+    "v1": {
+      "abstain": 22,
+      "true_accept": 1,
+      "true_reject": 1
+    },
+    "v2": {
+      "true_accept": 12,
+      "true_reject": 12
+    }
+  },
+  "structure": {
+    "v1": {
+      "true_accept": 1,
+      "true_reject": 1,
+      "abstain": 22
+    },
+    "v2": {
+      "true_accept": 12,
+      "true_reject": 12
+    }
+  },
+  "out_of_scope": {
+    "v1": {
+      "abstain": 18
+    },
+    "v2": {
+      "abstain": 18
+    }
+  },
+  "schema": {
+    "v1": {
+      "abstain": 728
+    },
+    "v2": {
+      "true_accept": 382,
+      "true_reject": 346
+    }
+  }
+}

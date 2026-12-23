@@ -1,2 +1,120 @@
-# tracejudge
-A deterministic execution judge for agent memory, typed tool calls and structured outputs. Telegraph Mission 10.
+# TraceJudge 0.3.0
+
+[Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v3.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
+
+A specialist Miner for [Mission 10, Model Economy](https://github.com/telegraphprotocol/bounties/issues/198). Given a task and an agent's reported result, check whether a typed plan, memory lookup or explicit constraint was met. No model calls, network clients, database, API key or wallet are required. A submitted trace is evidence supplied by the caller. The service cannot attest that an action actually ran.
+
+## What changed in 0.3.0
+
+The service now checks mixed plain-language instructions, quoted terms, numeric and list transformations, tabular output, calendar dates and a limited JSON Schema 2020-12 profile. The original eight HydraMind tool checks and snapshot replay remain available. The run below exercises the HTTP route on loopback. Direct HTTPS checks are recorded separately in [live.json](live.json). This is still a specialist checker.
+
+| New evaluation | 0.1.0 | 0.3.0 |
+|---|---:|---:|
+| Text constraints | 4/24 scored | 24/24 scored |
+| Data transformations | 2/24 scored | 24/24 scored |
+| Output structure | 2/24 scored | 24/24 scored |
+| Cases expected to abstain | 18/18 declined | 18/18 declined |
+| Selected public schema tests | 728 declined | 382 valid and 346 invalid classified correctly |
+
+The first three rows measure coverage. Both versions correctly distinguished full passes from non-passes on the cases they answered. The new prompts are development examples seen while building the service. The public schema tests supply independent labels and were also used to fix coverage gaps. Neither set estimates performance on hidden Telegraph tasks. A 422 response counts against actual [Miner validation](https://anjoman.ai/docs/miners/miner-validation).
+
+See [validation notes](validation/README.md) for exact data sources and scoring. The old module under validation/ is included for repeatability.
+
+## Run locally
+
+Use Python 3.12. Tested on CPython 3.12.16. From this directory, install the pinned packages once if needed. Only installation needs package access. All checks run offline.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 demo.py
+python3 -m unittest -v
+python3 evaluate.py
+python3 benchmark.py
+```
+
+The demo starts a temporary server on the loopback interface and exercises thirteen outcomes. See walkthrough.txt for an accessible transcript. The only optional dependency is PyYAML 6.0.3 for the manifest test. Without it that one test skips. The evaluation overwrites results.json and evidence.jsonl. Verdicts should reproduce, timings will vary. For interactive use start `python3 judge_http.py` in one terminal and run in another
+
+```sh
+curl -sS -H 'Content-Type: application/json' --data-binary @recall-foreign.json http://127.0.0.1:8765/judge
+curl -sS -H 'Content-Type: application/json' --data-binary @recall-current.json http://127.0.0.1:8765/judge
+```
+
+Try changing the result from ["3"] to ["1"] or ["2"]. The first is in dev, the second is superseded, the third is current in prod. Nothing is written to HydraMind.
+
+## Contract and scoring
+
+The [public node](https://devnode.telegraphprotocol.com/engine/v1/intents/TASK_EXECUTION_QUALITY_GENERAL) on 23 December 2026 listed the active canonical judgment child TASK_EXECUTION_QUALITY_GENERAL. The parent TASK_EXECUTION_QUALITY is a prefix. The child listed 17 Miners and an active evaluator. Listing metadata alone cannot establish quality or usage. The [Miner manifest](miner.yaml) maps task and result to the live endpoint. Use `python3 smoke.py --live` with curl installed to verify the hosted manifest and eight example requests against the local implementation. Direct HTTP uses no API credits. The public deployment uses a free Vercel plan with finite quotas and possible cold starts. Treat this as a test service with no uptime guarantee. Telegraph routing may incur a separate testnet charge. No production earnings are claimed.
+
+POST /judge with application/json. The only keys are task and result, both strings, each at most 32,768 characters. The outer body limit is 65,536 UTF-8 bytes. For a structured rubric, serialize the nested data into each string as the sample files show. The on-chain layout caps EACH input at 256 bytes and processes only verdict. Reason and score are off-chain. Use short fixtures for that path. Longer tests cover direct HTTP only.
+
+| Task | Expected result | Decision |
+|---|---|---|
+| {"recall":{"scope":"prod","query":"deploy"},"rows":[["2","prod","active",1,"deploy Monday"]]} | ["2"] | Exact order earns 10. A subset or wrong order with only qualified IDs earns 8 × returned fraction. An unsupported, repeated, missing-all or forbidden ID fails. Empty is correct if no evidence qualifies. |
+| {"calls":[{"name":"timeline","arguments":{"scope":"prod","entity_ref":"api"}}]} | Array of the required name/arguments envelopes | Explicit defaults equal omitted defaults. Exact match earns 10. A nonempty proper prefix earns 10 × completed fraction. Wrong order, argument, scope or any extra call fails. |
+| Return a JSON object with exactly these fields: id:string, count:integer | {"id":"A","count":2} | A subset of correctly typed keys earns proportional credit. Extra keys fail. Types are string, integer, number, boolean, object or array. Untyped keys test presence. |
+| Write exactly 3 words; start with "Fix" | Fix test suite | Semicolon-separated counts (words, characters, lines, bullet points), case-sensitive quoted include, exclude, start with, end with or return exactly. Clauses have equal weight. A single numeric sort task checks the full ordered JSON array including duplicates. |
+
+Rows are oldest first, with unique decimal ID strings, scope, status, trust in [0,1], text and optional entity list. Row index substitutes for timestamp. The in-memory reader implements scope, status and entity filters for the pinned query. HydraMind ranks by trust times lexical coverage, requires coverage of at least 0.8 and uses trust and recency for ties. Contradicted rows can still rank. Forgotten and superseded rows cannot. The service accepts complete snapshots as given. Use sanitized examples only.
+
+Tool checks cover all eight signatures in tools.json. The contract requires strict input types, bounded argument sizes and decimal string IDs. It checks retry payload consistency within a plan. It does not run tools, mutate state, validate return values for every tool, infer fact truth, or reconstruct actual graph changes. Numeric and textual comparisons are literal. Words split on whitespace, lines use splitlines, bullets start with -, * or • plus whitespace, and characters count Unicode code points. Common inconsistent bounds are rejected. No general constraint solver is present.
+
+A passing result returns satisfies, a partial result partially_satisfies and failure fails, with reason and numeric score 0–10. Errors in a candidate JSON result count as a failure for a valid structured task. Malformed outer JSON returns 400. Unsupported tasks or invalid reference rubrics return 422. The latter is intentional abstention and counts against network validation. A general request like “Review whether this travel plan meets my needs” is outside scope. This is a narrow deterministic checker. The local HTTP harness lacks production TLS, auth, rate limiting and availability controls.
+
+## Additional checks
+
+| Task string | Example result | Contract |
+|---|---|---|
+| Return the median of [1,2,7,8]. | 4.5 | Exact arithmetic including even-sized medians. A fraction like 1/3 may be used for repeating values. |
+| Convert 2.5 hours to minutes. | 150 minutes | Milliseconds through days. A bare number or a value in the requested unit is accepted. |
+| Deduplicate [1,true,1] preserving order. | [1,true] | Stable order and distinct JSON types. Only flat arrays. |
+| Return CSV with header id,name and exactly 1 data row. | id,name followed by a newline and 1,Alex | Checks header order, widths and row count with quoted fields supported. |
+| Return a JSON array of exactly three integers. | [2,3,4] | A boolean cannot stand in for a number. |
+| {"schema":{"type":"object","required":["status"],"properties":{"status":{"enum":["open","closed"]}}}} | {"status":"open"} | All-or-nothing validation. Nested requirements and local definitions are supported within limits. |
+
+The text grammar recognizes counts, quoted requirements and exclusions joined by “and”, semicolons or sentence boundaries. It supports small number words and exact literals. Sentence counting splits on end punctuation and whitespace. Abbreviations and free-form natural language can be ambiguous. For new schema, numeric, date, list and CSV tasks the output either passes or fails. The older field-list and compound text checks can also award partial credit.
+
+The JSON Schema path uses jsonschema 4.26.0 with a bounded keyword allowlist. The only references allowed are simple, acyclic, local definitions. The checker rejects arbitrary remote references, complex regular expressions and unrecognized constraints. Content with over 16 nesting levels, more than 256 elements per JSON collection or extreme numeric precision is outside the supported profile. Oversized or ambiguous structured results can be marked invalid even if another JSON reader accepts them. A schema must stay within the expansion budget of 96 nodes and ten recursive levels. General arithmetic accepts a small grammar of decimal literals, parentheses and the four basic operations. It never runs submitted code.
+
+## Original evaluation and limits
+
+| Local data | TraceJudge exact | Simple baseline exact |
+|---|---:|---:|
+| Scoped recall | 20/20 | 16/20 |
+| Typed calls | 17/17 | 15/17 |
+| JSON fields | 8/8 | 5/8 |
+| Text and sorting | 12/12 | 8/12 |
+| Seeded trust and scope stress cases | 180/180 | 116/180 |
+
+The 57 explicit examples are authored development tests. The stress set uses 60 generated scenarios with three candidate outputs each, seed 748. The strongest eligible hit is fixed by construction. These are correlated synthetic cases, not 180 independent tasks. A separate unit test uses seed 12983. No hidden network pool was queried. There is no claim of independent accuracy, technical score, or improvement over a live provider.
+
+Both methods get identical requests. The comparator uses newest-first active or contradicted lexical matches, typed tool names and order, exact field names, simple literal/count heuristics and numeric sorting. It omits trust ranking and plan argument equality. The comparator is deliberately simple. Inspect each decision and reference rationale in evidence.jsonl. Two HTTP passes with four workers measure local consistency and latency only. The captured results include 474/474 matching responses and 24.491 ms p95 on loopback. No public uptime or serving price was measured.
+
+## Reuse and provenance
+
+The [HydraMind source](https://github.com/himanshu748/hydramind/tree/9ff03a1e5a98d417d7cb7ac9bf552a20e8af1bd6/src/hydramind) is pre-existing MIT work. See HYDRAMIND-LICENSE.txt. The generated hydra_core.py retains selected helpers and MemoryService.recall, with a tiny replacement class constructor. tools.json records the eight MCP Python function signatures minus injected context. No HydraDB binary or driver is redistributed. To regenerate these two files locally from a checkout at the pinned commit run `python3 extract.py /path/to/hydramind/src/hydramind`. The extractor checks both Git blob IDs first.
+
+New for Part 2 are the extractor, snapshot reader, call-plan and output checks, HTTP endpoint, Miner mapping, tests, comparator, demo and evidence. The selected JSON Schema Test Suite files retain their [MIT license](validation/upstream/LICENSE). Rights to the original TraceJudge code are reserved. The installed packages retain their own licenses.
+
+## Telegraph MCP discovery
+
+The question was which judgment interface accepts an agent's task and result, which suppliers cover it, and what it costs to route a test. The [intent call](discovery/telegraph_intent.json) confirmed the two string inputs and three response fields. The [ranking](discovery/telegraph_ranking.json) and [provider search](discovery/telegraph_find_miners.json) recorded 17 Miners and a leading score of 0.8541 at epoch 254. The low listed price of 0.01 test USDC informed the price floor. These free lookups used the official stdio MCP server on the development network. They do not prove delivery of a paid inference or any comparative ranking for TraceJudge.
+
+For a fresh lookup with Node 24 and Python 3.12, install in a separate environment. Running the script overwrites the three discovery snapshots with live data. Rankings and counts can change.
+
+```sh
+cd discovery
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install mcp==1.29.0
+npm ci --ignore-scripts --no-audit --no-fund
+python3 discover.py
+```
+
+## Guided demo
+
+1. Open the live link. The production query returns a development memory. The judge rejects it. Replace the result with `["2"]` and choose **Check result** to see the current production memory pass.
+2. Choose **Tool sequence**. A missing evidence step earns 6.666667 out of 10. Copy the full array from the task into the result and check again. No tools execute.
+3. Choose **JSON types** and change true to 1. The score goes from 5 to 10 because the task specifies an integer. Open **Response JSON** to inspect the wire response.
+4. Choose **Abstention** to see HTTP 422. A subjective essay needs a human rubric. Use the transcript for a text-only alternative, including the raw inputs, status codes and verdicts.

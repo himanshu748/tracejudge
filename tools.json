@@ -1,0 +1,135 @@
+{
+  "remember": {
+    "arguments": {
+      "content": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      },
+      "entity_refs": {
+        "type": "list[str]"
+      },
+      "derived_from": {
+        "type": "list[str] | None",
+        "default": null
+      },
+      "idempotency_key": {
+        "type": "str | None",
+        "default": null
+      }
+    },
+    "returns": "str"
+  },
+  "recall": {
+    "arguments": {
+      "query": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      },
+      "entity_refs": {
+        "type": "list[str] | None",
+        "default": null
+      },
+      "limit": {
+        "type": "int",
+        "default": 10
+      }
+    },
+    "returns": "list[RecallResult]"
+  },
+  "revise": {
+    "arguments": {
+      "memory_id": {
+        "type": "str"
+      },
+      "content": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      },
+      "reason": {
+        "type": "str",
+        "default": "Explicit revision."
+      },
+      "entity_refs": {
+        "type": "list[str] | None",
+        "default": null
+      }
+    },
+    "returns": "str"
+  },
+  "timeline": {
+    "arguments": {
+      "scope": {
+        "type": "str"
+      },
+      "entity_ref": {
+        "type": "str"
+      },
+      "limit": {
+        "type": "int",
+        "default": 20
+      }
+    },
+    "returns": "list[TimelineResult]"
+  },
+  "trace_memory": {
+    "arguments": {
+      "memory_id": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      },
+      "max_hops": {
+        "type": "int",
+        "default": 2
+      },
+      "max_paths": {
+        "type": "int",
+        "default": 20
+      }
+    },
+    "returns": "MemoryTrace"
+  },
+  "check_conflict": {
+    "arguments": {
+      "content": {
+        "type": "str"
+      },
+      "entity_refs": {
+        "type": "list[str]"
+      },
+      "scope": {
+        "type": "str"
+      }
+    },
+    "returns": "list[ConflictResult]"
+  },
+  "explain_trust": {
+    "arguments": {
+      "memory_id": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      }
+    },
+    "returns": "list[str]"
+  },
+  "forget": {
+    "arguments": {
+      "memory_id": {
+        "type": "str"
+      },
+      "scope": {
+        "type": "str"
+      }
+    },
+    "returns": "bool"
+  }
+}

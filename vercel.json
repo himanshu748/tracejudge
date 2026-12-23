@@ -1,0 +1,6 @@
+{
+ "framework":null,"outputDirectory":"static",
+ "functions":{"api/index.py":{"includeFiles":"tools.json","maxDuration":10}},
+ "rewrites":[{"source":"/judge","destination":"/api/index"}],
+ "headers":[{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"no-referrer"}]}]
+}

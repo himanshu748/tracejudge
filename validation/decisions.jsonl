@@ -1,0 +1,818 @@
+{"family":"text","case":"0/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"0/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"1/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"1/no","expected_full_pass":false,"old":null,"current":{"verdict":"partially_satisfies","reason":"Failed clauses 2","score":5.0},"http":200}
+{"family":"text","case":"2/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"2/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"3/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"3/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1, 2, 3","score":0.0},"http":200}
+{"family":"text","case":"4/yes","expected_full_pass":true,"old":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"4/no","expected_full_pass":false,"old":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"5/yes","expected_full_pass":true,"old":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"5/no","expected_full_pass":false,"old":{"verdict":"fails","reason":"Failed clauses 1, 2","score":0.0},"current":{"verdict":"fails","reason":"Failed clauses 1, 2","score":0.0},"http":200}
+{"family":"text","case":"6/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"6/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"7/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"7/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"8/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"8/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"9/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"9/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1, 2","score":0.0},"http":200}
+{"family":"text","case":"10/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"text","case":"10/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"text","case":"11/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"text","case":"11/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Invalid, duplicate-key or oversized JSON","score":0},"http":200}
+{"family":"data","case":"12/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"12/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"13/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"13/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"14/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"14/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"15/yes","expected_full_pass":true,"old":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"current":{"verdict":"satisfies","reason":"All explicit constraints match","score":10},"http":200}
+{"family":"data","case":"15/no","expected_full_pass":false,"old":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"current":{"verdict":"fails","reason":"Failed clauses 1","score":0.0},"http":200}
+{"family":"data","case":"16/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Array order, types and multiplicities match","score":10},"http":200}
+{"family":"data","case":"16/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Expected a matching ordered JSON array","score":0},"http":200}
+{"family":"data","case":"17/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Array order, types and multiplicities match","score":10},"http":200}
+{"family":"data","case":"17/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Expected a matching ordered JSON array","score":0},"http":200}
+{"family":"data","case":"18/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Array order, types and multiplicities match","score":10},"http":200}
+{"family":"data","case":"18/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Expected a matching ordered JSON array","score":0},"http":200}
+{"family":"data","case":"19/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"19/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"20/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"20/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"21/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"21/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"22/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"22/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"data","case":"23/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Exact numeric result matches","score":10},"http":200}
+{"family":"data","case":"23/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Computed value differs from the result","score":0},"http":200}
+{"family":"structure","case":"24/yes","expected_full_pass":true,"old":{"verdict":"satisfies","reason":"Exact field set and declared JSON types match","score":10},"current":{"verdict":"satisfies","reason":"Exact field set and declared JSON types match","score":10},"http":200}
+{"family":"structure","case":"24/no","expected_full_pass":false,"old":{"verdict":"fails","reason":"Expected an object with no extra keys","score":0},"current":{"verdict":"fails","reason":"Expected an object with no extra keys","score":0},"http":200}
+{"family":"structure","case":"25/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"25/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"structure","case":"26/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"26/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"structure","case":"27/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"27/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"structure","case":"28/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"28/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"structure","case":"29/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"CSV header, width and requested row count match","score":10},"http":200}
+{"family":"structure","case":"29/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Inconsistent CSV column count","score":0},"http":200}
+{"family":"structure","case":"30/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"Valid calendar date in requested format","score":10},"http":200}
+{"family":"structure","case":"30/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Invalid date or date format","score":0},"http":200}
+{"family":"structure","case":"31/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"31/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"Invalid, duplicate-key or oversized JSON","score":0},"http":200}
+{"family":"structure","case":"32/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"32/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"structure","case":"33/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"33/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxItems","score":0},"http":200}
+{"family":"structure","case":"34/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"CSV header, width and requested row count match","score":10},"http":200}
+{"family":"structure","case":"34/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"CSV header mismatch","score":0},"http":200}
+{"family":"structure","case":"35/yes","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"structure","case":"35/no","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"out_of_scope","case":"0","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"1","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"2","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"3","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"4","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"5","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"6","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"7","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"8","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"9","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"10","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"11","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"12","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"13","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"14","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"15","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"16","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"out_of_scope","case":"17","expected_full_pass":null,"old":null,"current":null,"http":422}
+{"family":"schema","case":"additionalProperties.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/0/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/2/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/6/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/9/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/9/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: additionalProperties","score":0},"http":200}
+{"family":"schema","case":"additionalProperties.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/11/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"additionalProperties.json/11/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"allOf.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"allOf.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/1/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/1/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"allOf.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/2/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maximum","score":0},"http":200}
+{"family":"schema","case":"allOf.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"allOf.json/5/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"allOf.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"allOf.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"allOf.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"allOf.json/10/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"allOf.json/11/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/0/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"anyOf.json/1/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"anyOf.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"anyOf.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"anyOf.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/5/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"anyOf.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/6/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"anyOf.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: anyOf","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/0/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"boolean_schema.json/1/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"const.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/1/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/2/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/2/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/5/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/6/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/6/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/8/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/9/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/10/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/10/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/10/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/10/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/10/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/10/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/10/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/10/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/11/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/11/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/11/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/12/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/12/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/12/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/12/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/12/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/13/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/13/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/13/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/13/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/14/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/14/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/15/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/15/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"const.json/16/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"const.json/16/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"contains.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/0/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/0/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/0/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/2/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/3/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/3/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/3/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/3/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/3/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/3/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"contains.json/4/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/4/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"contains.json/5/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/5/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/7/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/7/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/10/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/11/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/11/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/11/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/11/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/11/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/12/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/12/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/12/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/12/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/12/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/12/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/13/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/13/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/14/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/14/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/14/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/14/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/15/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/15/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/15/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/15/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/16/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/16/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/18/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/18/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/18/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/19/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/19/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/20/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/20/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/20/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/20/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/20/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/21/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/21/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/22/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: contains","score":0},"http":200}
+{"family":"schema","case":"contains.json/22/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/22/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"contains.json/23/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"contains.json/23/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxContains","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/1/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/3/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/3/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/5/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/7/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/7/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/10/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/12/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/12/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"dependentRequired.json/12/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"dependentRequired.json/12/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: dependentRequired","score":0},"http":200}
+{"family":"schema","case":"enum.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/1/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/1/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/2/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/4/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/4/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"enum.json/4/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"enum.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/5/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/5/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/6/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/6/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/8/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/9/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/10/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/10/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/10/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/10/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/10/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/11/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/11/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/11/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/12/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/12/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/12/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/13/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/13/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/13/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/14/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/14/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/15/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/16/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/16/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/17/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/17/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"enum.json/18/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"enum.json/18/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: enum","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/3/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/4/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: multipleOf","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/6/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/8/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/8/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/9/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/9/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/9/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: const","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/10/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"if-then-else.json/10/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/11/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"if-then-else.json/11/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"items.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/0/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/1/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/1/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/1/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/1/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/3/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"items.json/4/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"items.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"items.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"items.json/7/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/7/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"items.json/7/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/10/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/10/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/11/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/12/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/16/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/16/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/16/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/16/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/16/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"items.json/19/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/21/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"items.json/21/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/23/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"items.json/23/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"items.json/25/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"items.json/25/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxItems.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxItems.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxItems.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxItems","score":0},"http":200}
+{"family":"schema","case":"maxItems.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxItems.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxItems.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxItems","score":0},"http":200}
+{"family":"schema","case":"maxLength.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxLength.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxLength.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxLength","score":0},"http":200}
+{"family":"schema","case":"maxLength.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxLength.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxLength.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxLength.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxLength","score":0},"http":200}
+{"family":"schema","case":"maxProperties.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxProperties","score":0},"http":200}
+{"family":"schema","case":"maxProperties.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxProperties","score":0},"http":200}
+{"family":"schema","case":"maxProperties.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maxProperties.json/2/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxProperties","score":0},"http":200}
+{"family":"schema","case":"maximum.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maximum","score":0},"http":200}
+{"family":"schema","case":"maximum.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/1/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/1/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maximum","score":0},"http":200}
+{"family":"schema","case":"maximum.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: exclusiveMaximum","score":0},"http":200}
+{"family":"schema","case":"maximum.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: exclusiveMaximum","score":0},"http":200}
+{"family":"schema","case":"maximum.json/4/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"maximum.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: exclusiveMaximum","score":0},"http":200}
+{"family":"schema","case":"minItems.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minItems.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minItems.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minItems","score":0},"http":200}
+{"family":"schema","case":"minItems.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minItems.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minItems.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minItems","score":0},"http":200}
+{"family":"schema","case":"minLength.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minLength.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minLength.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minLength","score":0},"http":200}
+{"family":"schema","case":"minLength.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minLength.json/0/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minLength","score":0},"http":200}
+{"family":"schema","case":"minLength.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minLength.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minLength","score":0},"http":200}
+{"family":"schema","case":"minProperties.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minProperties","score":0},"http":200}
+{"family":"schema","case":"minProperties.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/0/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minProperties.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minProperties","score":0},"http":200}
+{"family":"schema","case":"minimum.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"minimum.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/3/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/3/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/3/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/3/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"minimum.json/3/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minimum","score":0},"http":200}
+{"family":"schema","case":"minimum.json/3/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"minimum.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: exclusiveMinimum","score":0},"http":200}
+{"family":"schema","case":"minimum.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: exclusiveMinimum","score":0},"http":200}
+{"family":"schema","case":"minimum.json/4/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/2/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/3/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/3/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/4/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/5/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"not.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/6/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/8/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"not.json/8/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: not","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/0/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/1/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/2/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/5/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/6/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/6/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/6/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/8/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/8/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/8/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/8/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/9/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/9/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/9/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"oneOf.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"oneOf.json/10/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: oneOf","score":0},"http":200}
+{"family":"schema","case":"properties.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/0/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/0/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/0/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: maxItems","score":0},"http":200}
+{"family":"schema","case":"properties.json/1/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minItems","score":0},"http":200}
+{"family":"schema","case":"properties.json/1/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/1/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: minItems","score":0},"http":200}
+{"family":"schema","case":"properties.json/1/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/1/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/1/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/2/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"properties.json/2/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: false schema","score":0},"http":200}
+{"family":"schema","case":"properties.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/5/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/5/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/5/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/5/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"properties.json/5/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"properties.json/6/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"required.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/1/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/1/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/1/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/1/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/1/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/1/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/4/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/6/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/6/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/6/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/6/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/6/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/6/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"required.json/6/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"required.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: required","score":0},"http":200}
+{"family":"schema","case":"type.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/0/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/2/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/2/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/2/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/2/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/2/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/2/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/2/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/2/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/2/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/3/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/3/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/3/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/3/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/4/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/4/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/5/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/5/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/6/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/6/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/6/9","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/8","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/7/9","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/9/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/10/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/10/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/10/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/10/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/10/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/10/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/10/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/11/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/11/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/11/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/11/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/11/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/12/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/12/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/12/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"type.json/12/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"type.json/12/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: type","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/5","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/9","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/10","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/11","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/12","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/13","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/14","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/15","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/16","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/17","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/18","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/19","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/20","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/21","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/22","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/23","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/24","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/25","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/26","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/27","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/28","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/0/29","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/8","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/9","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/10","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/11","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/12","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/13","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/14","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/1/15","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/2/0","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/2/1","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/2/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/6","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/3/7","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/5/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/5/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/5/2","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/5/3","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: uniqueItems","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/5/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/4","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/5","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/6","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/7/7","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/9/0","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/9/1","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/9/2","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/9/3","expected_full_pass":true,"old":null,"current":{"verdict":"satisfies","reason":"JSON satisfies the requested structure","score":10},"http":200}
+{"family":"schema","case":"uniqueItems.json/9/4","expected_full_pass":false,"old":null,"current":{"verdict":"fails","reason":"JSON constraint failed: items","score":0},"http":200}

@@ -1,0 +1,20 @@
+[
+ "Summarize this legal brief accurately in two paragraphs.",
+ "Translate Good morning to Hindi.",
+ "Count the distinct visitors in the private database.",
+ "Review the patch for correctness and explain tradeoffs.",
+ "Return exactly three words about the solar system.",
+ "List two renewable energy sources and include \"wind\".",
+ "Write exactly 2 sentences about India.",
+ "Write a compelling pitch in 3 lines.",
+ "Sort [2,1] ascending then report the average.",
+ "Write exactly 3 words and at most 2 words.",
+ "Return JSON with each field fact-checked against a primary source.",
+ "Extract the best answer from this conversation.",
+ "What is 5 + 4? Explain the logic.",
+ "Classify sentiment as positive or negative.",
+ "Output a JSON array of strings that are all prime numbers.",
+ "Include \"safe\"; exclude \"safe\".",
+ "Write an apology to a customer and keep it short.",
+ "Determine whether the agent really sent the refund."
+]

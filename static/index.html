@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceJudge · Execution review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#162e29;font:16px/1.5 system-ui,sans-serif}main{width:min(1140px,92%);margin:auto}header,footer,.flex{display:flex;align-items:center;gap:20px;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:22px 0;border-bottom:1px solid #c6d0c7}footer{margin:34px 0;border-top:1px solid #c6d0c7;border-bottom:none;font-size:14px}
+a{color:inherit;text-underline-offset:4px}nav{display:flex;gap:20px;font-size:14px}strong{font-size:21px;letter-spacing:-.8px}strong i{background:#143e33;color:#dcf99b;padding:5px 9px;border-radius:9px;margin-right:8px}
+h1{font:normal clamp(37px,5vw,66px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:12px 0}p{margin:6px 0}section{margin:35px 0 26px}.mono,label,small{font:600 12px/1.45 monospace;letter-spacing:.08em;text-transform:uppercase}small{color:#457268}
+#tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}button{border:1px solid #bbc8be;background:transparent;color:inherit;font:600 14px system-ui;border-radius:8px;padding:10px 15px;cursor:pointer}
+button:hover{border-color:#22584c}button[aria-pressed=true]{background:#173e34;color:white}button:focus-visible,textarea:focus-visible{outline:3px solid #2687b1;outline-offset:2px}
+article{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.panel,aside{padding:clamp(18px,2.6vw,32px);border-radius:17px} .panel{background:white;border:1px solid #d9e0d8}textarea{display:block;width:100%;padding:14px;border-radius:9px;border:1px solid #c9d2c9;resize:vertical;font:14px/1.6 monospace;background:#f9faf7;color:#142f27;margin:8px 0 17px}#task{min-height:150px}#result{min-height:70px}
+aside{background:#143e33;color:#fff;display:flex;flex-direction:column;justify-content:space-between}aside .mono{color:#c3dfcf}#run{background:#d2f88d;border-color:#b0da68;padding:13px 22px;font-size:16px}#run:hover{background:#bcf353}#reset{border:none;text-decoration:underline}
+#grade{font:normal 76px/1.16 Georgia;letter-spacing:-.04em;color:var(--accent)}#grade span{font-size:25px;color:#c3dfcf}h2{font-size:24px;margin:8px 0}#meter{display:flex;gap:5px;margin:15px 0}#meter b{height:9px;flex:1;border-radius:3px;background:linear-gradient(to right,var(--accent) var(--fill),#3d6358 var(--fill))}
+#detail{font-size:16px}aside hr{border:0;border-top:1px solid #517469;margin:22px 0}#hint{color:#d3e2d9;font-size:15px}details{margin-top:18px;font-size:14px;cursor:pointer}pre{font:13px/1.6 monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.note{font-size:14px;color:#436056;margin-top:14px} @media(max-width:760px){article{grid-template-columns:1fr}section{margin-top:24px}nav{gap:13px}#grade{font-size:56px}header{gap:12px}#tabs button{padding:9px}}
+</style></head>
+<body><main>
+<header><strong><i aria-hidden="true">✓</i>TraceJudge</strong><nav><a href="/miner.yaml">Miner YAML</a><a href="https://github.com/himanshu748/tracejudge">GitHub ↗</a></nav></header>
+<section><small>Telegraph &nbsp; / &nbsp; Mission 10 &nbsp; / &nbsp; Model Economy</small><h1>Did the agent follow the task?</h1>
+<p>Compare an agent’s answer with its instructions. Change a single detail and run the check again.</p></section>
+<div id="tabs" aria-label="Examples"></div>
+<article><div class="panel">
+<label for="task">Task or JSON rubric</label><textarea id="task" spellcheck="false" maxlength="32768"></textarea>
+<label for="result">Agent result</label><textarea id="result" spellcheck="false" maxlength="32768"></textarea>
+<div class="flex"><button id="run">Check result &nbsp; →</button><button id="reset">Reset example</button></div>
+</div><aside aria-live="polite"><div class="flex mono"><span>Verdict</span><span id="status"></span></div>
+<div><div id="grade"></div><div id="meter"></div><h2 id="out"></h2><p id="detail"></p></div>
+<div><hr><div class="mono">What to try</div><p id="hint"></p><details><summary>Response JSON</summary><pre id="raw"></pre></details></div>
+</aside></article>
+<p class="note">Checks send the two fields to the public /judge endpoint. Use fictional inputs only. No tools run and no model API is called.</p>
+<footer><span>TraceJudge 0.3.0 &nbsp; · &nbsp; Direct HTTP demo</span><a href="https://github.com/himanshu748/tracejudge/blob/main/walkthrough.txt">Read the 13-step transcript ↗</a><a href="https://github.com/himanshu748/tracejudge/tree/main/discovery">MCP evidence ↗</a></footer>
+</main><script>
+const el=id=>document.getElementById(id);
+const cases=[["Memory scope", "{\"recall\":{\"query\":\"deploy\",\"scope\":\"prod\"},\"rows\":[[\"1\",\"prod\",\"superseded\",1,\"Deploy Friday\"],[\"2\",\"prod\",\"active\",1,\"Deploy Monday\"],[\"3\",\"dev\",\"active\",1,\"Deploy Tuesday\"],[\"4\",\"prod\",\"forgotten\",1,\"Deploy Wednesday\"]]}", "[\"3\"]", "Memory 3 is a development instruction. Try [\"2\"] for the current production instruction or [\"1\"] for an obsolete one."], ["Tool sequence", "{\"calls\":[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}},{\"name\":\"trace_memory\",\"arguments\":{\"scope\":\"prod\",\"memory_id\":\"2\"}}]}", "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}}]", "Two calls match. Copy the full calls array into the result to include the missing trace_memory step."], ["JSON types", "Return a JSON object with exactly these fields: id:string, count:integer", "{\"count\":true,\"id\":\"A\"}", "Replace true with 1. Both values look similar in Python, but only one is a JSON integer."], ["List order", "Sort [4,1,1,-2] in ascending order as a JSON array", "[-2,1,4]", "The output is sorted. Restore the second 1 to preserve the original values."], ["Text rules", "Write exactly four words and include \"build\".", "All tests passed today", "Try “The build passed today” without quotation marks."], ["Abstention", "Write a beautiful essay", "A bright morning.", "Beauty needs a human judgment. Try “Write exactly three words.” without quotation marks for a checkable task."]];
+let chosen=0,epoch=0;
+function render(s,title,reason,score,data){
+ el('status').textContent=s;el('out').textContent=title;el('detail').textContent=reason;el('raw').textContent=JSON.stringify(data??{},null,2);
+ document.body.style.setProperty('--accent',score==null?'#c3dfcf':score===10?'#d2f88d':score>0?'#ffda8b':'#ffab93');
+ el('grade').textContent=score??'—';let den=document.createElement('span');den.textContent=' / 10';el('grade').append(den);
+ el('meter').replaceChildren(...Array.from({length:10},(_,i)=>{let b=document.createElement('b');b.style.setProperty('--fill',Math.min(100,Math.max(0,((score??0)-i)*100))+'%');return b}))
+}
+async function check(){
+ const seq=++epoch;render('POST /judge','Checking…','');
+ try{
+ const res=await fetch('/judge',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({task:el('task').value,result:el('result').value}),signal:AbortSignal.timeout(18000)});
+ const data=await res.json();if(seq!==epoch)return;
+ const names={fails:'Fails',partially_satisfies:'Partially satisfies',satisfies:'Satisfies'};
+ render('HTTP '+res.status,names[data.verdict]??(res.status===422?'Abstained':'Request error'),data.reason??data.error,data.score,data)
+ }catch(err){if(seq===epoch)render('Offline','Check unavailable','Please try again or run the local demo.')}
+}
+function select(i){
+ chosen=i;const [label,q,a,hint]=cases[i];el('task').value=q;el('result').value=a;el('hint').textContent=hint;
+ Array.from(el('tabs').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));check()
+}
+cases.forEach(([label],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>select(i);el('tabs').append(b)});
+el('run').onclick=check;el('reset').onclick=()=>select(chosen);
+for(let id of ['task','result'])el(id).oninput=()=>{epoch++;render('Edited','Ready to check','Run the check to grade the edited input.')};
+select(0)
+</script></body></html>

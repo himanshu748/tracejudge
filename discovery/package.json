@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@telegraphprotocol/telegraph-protocol-mcp": "^2.4.4"
+  }
+}

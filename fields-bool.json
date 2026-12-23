@@ -1,0 +1,4 @@
+{
+  "task": "Return a JSON object with exactly these fields: id:string, count:integer",
+  "result": "{\"count\":true,\"id\":\"A\"}"
+}

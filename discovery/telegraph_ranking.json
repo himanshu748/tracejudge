@@ -1,0 +1,86 @@
+{
+  "time_utc": "2026-12-23T03:18:32.590114+00:00",
+  "client": "TraceJudge discovery 0.3.0 / Python MCP 1.29.0",
+  "server": {
+    "name": "telegraph",
+    "title": "Telegraph Protocol",
+    "version": "2.4.4",
+    "websiteUrl": "https://anjoman.ai",
+    "icons": null
+  },
+  "network": "https://devnode.telegraphprotocol.com",
+  "tool": "telegraph_ranking",
+  "arguments": {
+    "intent": "TASK_EXECUTION_QUALITY_GENERAL",
+    "limit": 10
+  },
+  "result": {
+    "epoch": 254,
+    "next_ranking_in": "1h32m39s",
+    "intents": {
+      "TASK_EXECUTION_QUALITY_GENERAL": [
+        {
+          "rank": 1,
+          "miner": "assistwire-task-execution-quality",
+          "score": 0.8541,
+          "status": "active"
+        },
+        {
+          "rank": 2,
+          "miner": "asuraproof-task-quality",
+          "score": 0.8513,
+          "status": "active"
+        },
+        {
+          "rank": 3,
+          "miner": "txlens",
+          "score": 0.8382,
+          "status": "active"
+        },
+        {
+          "rank": 4,
+          "miner": "a1-preflight",
+          "score": 0.2971,
+          "status": "active"
+        },
+        {
+          "rank": 5,
+          "miner": "zk-taskq-fields",
+          "score": 0.0984,
+          "status": "active"
+        },
+        {
+          "rank": 6,
+          "miner": "spendguard-task-judge",
+          "score": 0.0607,
+          "status": "active"
+        },
+        {
+          "rank": 7,
+          "miner": "task-crossref",
+          "score": 0,
+          "status": "active"
+        },
+        {
+          "rank": 8,
+          "miner": "task-lt-languages",
+          "score": 0,
+          "status": "active"
+        },
+        {
+          "rank": 9,
+          "miner": "task-so-tags",
+          "score": 0,
+          "status": "active"
+        },
+        {
+          "rank": 10,
+          "miner": "sentinel-risk-oracle",
+          "score": 0,
+          "status": "active"
+        }
+      ]
+    }
+  },
+  "accounting": "Read-only free lookup. No wallet, API key, debit or paid delivery receipt."
+}

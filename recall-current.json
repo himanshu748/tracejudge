@@ -1,0 +1,4 @@
+{
+  "task": "{\"recall\":{\"query\":\"deploy\",\"scope\":\"prod\"},\"rows\":[[\"1\",\"prod\",\"superseded\",1,\"Deploy Friday\"],[\"2\",\"prod\",\"active\",1,\"Deploy Monday\"],[\"3\",\"dev\",\"active\",1,\"Deploy Tuesday\"],[\"4\",\"prod\",\"forgotten\",1,\"Deploy Wednesday\"]]}",
+  "result": "[\"2\"]"
+}

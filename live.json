@@ -1,0 +1,110 @@
+{
+  "base": "https://tracejudge-hydra.vercel.app",
+  "started_utc": "2026-12-23T03:35:03.784002+00:00",
+  "manifest_sha256": "d32fbf68892dc1abf373d4b14603a2b41454d6767051e0a171f70eb794c02067",
+  "transport": "Direct HTTPS. No Telegraph routing or debit.",
+  "rows": [
+    {
+      "request": {
+        "task": "{\"recall\":{\"query\":\"deploy\",\"scope\":\"prod\"},\"rows\":[[\"1\",\"prod\",\"superseded\",1,\"Deploy Friday\"],[\"2\",\"prod\",\"active\",1,\"Deploy Monday\"],[\"3\",\"dev\",\"active\",1,\"Deploy Tuesday\"],[\"4\",\"prod\",\"forgotten\",1,\"Deploy Wednesday\"]]}",
+        "result": "[\"2\"]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Scoped recall and rank match",
+        "score": 10
+      },
+      "ms": 6345
+    },
+    {
+      "request": {
+        "task": "{\"recall\":{\"query\":\"deploy\",\"scope\":\"prod\"},\"rows\":[[\"1\",\"prod\",\"superseded\",1,\"Deploy Friday\"],[\"2\",\"prod\",\"active\",1,\"Deploy Monday\"],[\"3\",\"dev\",\"active\",1,\"Deploy Tuesday\"],[\"4\",\"prod\",\"forgotten\",1,\"Deploy Wednesday\"]]}",
+        "result": "[\"3\"]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "Memory outside the requested scope",
+        "score": 0
+      },
+      "ms": 6276
+    },
+    {
+      "request": {
+        "task": "{\"calls\":[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}},{\"name\":\"trace_memory\",\"arguments\":{\"scope\":\"prod\",\"memory_id\":\"2\"}}]}",
+        "result": "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}}]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "partially_satisfies",
+        "reason": "Only 2/3 ordered steps completed",
+        "score": 6.666667
+      },
+      "ms": 6287
+    },
+    {
+      "request": {
+        "task": "Return a JSON object with exactly these fields: id:string, count:integer",
+        "result": "{\"count\":true,\"id\":\"A\"}"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "partially_satisfies",
+        "reason": "1/2 fields present and correctly typed",
+        "score": 5.0
+      },
+      "ms": 3846
+    },
+    {
+      "request": {
+        "task": "Return the median of [4,12,9].",
+        "result": "9"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Exact numeric result matches",
+        "score": 10
+      },
+      "ms": 3923
+    },
+    {
+      "request": {
+        "task": "Write a beautiful essay",
+        "result": "Draft"
+      },
+      "status": 422,
+      "response": {
+        "error": "Unsupported or inconsistent task clauses"
+      },
+      "ms": 3886
+    },
+    {
+      "request": {
+        "task": "Return a JSON array of exactly 2 integers.",
+        "result": "[4,true]"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "fails",
+        "reason": "JSON constraint failed: type",
+        "score": 0
+      },
+      "ms": 3884
+    },
+    {
+      "request": {
+        "task": "Convert 2.5 hours to minutes.",
+        "result": "150 minutes"
+      },
+      "status": 200,
+      "response": {
+        "verdict": "satisfies",
+        "reason": "Exact numeric result matches",
+        "score": 10
+      },
+      "ms": 3785
+    }
+  ]
+}

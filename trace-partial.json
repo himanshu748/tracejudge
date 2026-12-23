@@ -1,0 +1,4 @@
+{
+  "task": "{\"calls\":[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}},{\"name\":\"trace_memory\",\"arguments\":{\"scope\":\"prod\",\"memory_id\":\"2\"}}]}",
+  "result": "[{\"name\":\"recall\",\"arguments\":{\"scope\":\"prod\",\"query\":\"deploy\"}},{\"name\":\"timeline\",\"arguments\":{\"scope\":\"prod\",\"entity_ref\":\"api\"}}]"
+}

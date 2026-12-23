@@ -1,0 +1,87 @@
+{
+  "time_utc": "2026-12-23T03:18:32.589768+00:00",
+  "client": "TraceJudge discovery 0.3.0 / Python MCP 1.29.0",
+  "server": {
+    "name": "telegraph",
+    "title": "Telegraph Protocol",
+    "version": "2.4.4",
+    "websiteUrl": "https://anjoman.ai",
+    "icons": null
+  },
+  "network": "https://devnode.telegraphprotocol.com",
+  "tool": "telegraph_intent",
+  "arguments": {
+    "intent": "TASK_EXECUTION_QUALITY_GENERAL"
+  },
+  "result": {
+    "intent": "TASK_EXECUTION_QUALITY_GENERAL",
+    "kind": "judgment",
+    "description": "Query supplies an agent or job's actual output together with the task it was given, and asks how well it was executed against a rubric or an expected schema. Example: \"Here is the task spec and the agent's output: score it against this rubric and the required JSON schema.\" \u2192 TASK_EXECUTION_QUALITY_GENERAL. Not: \"Book me a flight and reserve a hotel.\" (a request to perform the task) \u2192 TASK_COMPLETION_GENERAL. Not: \"Rate this model answer for factual accuracy and hallucination.\" (judging generative content itself) \u2192 LLM_OUTPUT_EVALUATION_GENERAL.",
+    "miners": 17,
+    "params": [
+      {
+        "name": "task",
+        "type": "string",
+        "required": true,
+        "description": "The task"
+      },
+      {
+        "name": "result",
+        "type": "string",
+        "required": true,
+        "description": "The result to judge"
+      }
+    ],
+    "answer_fields": [
+      {
+        "name": "verdict",
+        "type": "enum",
+        "description": "Whether the result satisfies the task"
+      },
+      {
+        "name": "reason",
+        "type": "string",
+        "description": "Why the result was judged so"
+      },
+      {
+        "name": "score",
+        "type": "number",
+        "unit": "score (0-10)",
+        "description": "Quality score the answer gives, 0 to 10"
+      }
+    ],
+    "top_ranked": [
+      {
+        "rank": 1,
+        "miner": "assistwire-task-execution-quality",
+        "score": 0.8541,
+        "status": "active"
+      },
+      {
+        "rank": 2,
+        "miner": "asuraproof-task-quality",
+        "score": 0.8513,
+        "status": "active"
+      },
+      {
+        "rank": 3,
+        "miner": "txlens",
+        "score": 0.8382,
+        "status": "active"
+      },
+      {
+        "rank": 4,
+        "miner": "a1-preflight",
+        "score": 0.2971,
+        "status": "active"
+      },
+      {
+        "rank": 5,
+        "miner": "zk-taskq-fields",
+        "score": 0.0984,
+        "status": "active"
+      }
+    ]
+  },
+  "accounting": "Read-only free lookup. No wallet, API key, debit or paid delivery receipt."
+}

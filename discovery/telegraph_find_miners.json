@@ -1,0 +1,284 @@
+{
+  "time_utc": "2026-12-23T03:18:32.590159+00:00",
+  "client": "TraceJudge discovery 0.3.0 / Python MCP 1.29.0",
+  "server": {
+    "name": "telegraph",
+    "title": "Telegraph Protocol",
+    "version": "2.4.4",
+    "websiteUrl": "https://anjoman.ai",
+    "icons": null
+  },
+  "network": "https://devnode.telegraphprotocol.com",
+  "tool": "telegraph_find_miners",
+  "arguments": {
+    "intent": "TASK_EXECUTION_QUALITY_GENERAL",
+    "limit": 20
+  },
+  "result": {
+    "intent": "TASK_EXECUTION_QUALITY_GENERAL",
+    "count": 17,
+    "miners": [
+      {
+        "id": "4425",
+        "slug": "assistwire-task-execution-quality",
+        "name": "Task result quality check",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 1,
+        "score": 0.8541,
+        "requests_served": 119,
+        "endpoints": [
+          "GET /task-quality"
+        ],
+        "description": "Checks a result against its task fact by fact, using the text in the task and reference text. It grades the result satisfies, partially_satisfies or fails with\u2026"
+      },
+      {
+        "id": "6855",
+        "slug": "asuraproof-task-quality",
+        "name": "AsuraProof Strict Constraint Task Quality Judge",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 2,
+        "score": 0.8513,
+        "endpoints": [
+          "GET /task-quality"
+        ],
+        "description": "Audits whether a submitted result satisfies every factual, numerical and structural requirement of its assigned task."
+      },
+      {
+        "id": "6121",
+        "slug": "txlens",
+        "name": "TxLens",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 3,
+        "score": 0.8382,
+        "requests_served": 6784,
+        "endpoints": [
+          "GET /check-tx",
+          "GET /gas-price",
+          "GET /wallet-balance",
+          "GET /token-holders",
+          "GET /tvl",
+          "GET /crypto-price",
+          "GET /stock-price",
+          "GET /ssl-check"
+        ],
+        "description": "TxLens provides live, verifiable answers to on-chain and market questions from authoritative sources. Covering 123 intents across blockchain, finance, weather,\u2026"
+      },
+      {
+        "id": "6255",
+        "slug": "a1-preflight",
+        "name": "PREFLIGHT Infrastructure Signals",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 4,
+        "score": 0.2971,
+        "requests_served": 7686,
+        "endpoints": [
+          "GET /ssl-check",
+          "GET /url-scan",
+          "GET /gas-price",
+          "GET /wallet-balance",
+          "GET /tx-lookup",
+          "GET /crypto-price",
+          "GET /tvl",
+          "GET /fx-rate"
+        ],
+        "description": "Deterministic infrastructure and on-chain signals for autonomous systems, each read live at question time. TLS verification performs a real handshake with chai\u2026"
+      },
+      {
+        "id": "4877",
+        "slug": "zk-taskq-fields",
+        "name": "Task Quality Field Preservation",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 5,
+        "score": 0.0984,
+        "requests_served": 59,
+        "endpoints": [
+          "GET /task-quality"
+        ],
+        "description": "Assesses a supplied result against its task through the existing MiniMax-backed worker. The separate task and result fields are passed together. This proposal \u2026"
+      },
+      {
+        "id": "6394",
+        "slug": "spendguard-task-judge",
+        "name": "SpendGuard Task Judge",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 6,
+        "score": 0.0607,
+        "endpoints": [
+          "GET /task-quality"
+        ],
+        "description": "Deterministic judge for whether a result satisfies a task. Checks explicit, testable requirements (word, sentence and item counts; JSON validity and required k\u2026"
+      },
+      {
+        "id": "4009",
+        "slug": "task-crossref",
+        "name": "Crossref Works",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 7,
+        "score": 0,
+        "requests_served": 1,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "Crossref scholarly works for rubrics. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4013",
+        "slug": "task-lt-languages",
+        "name": "LanguageTool Languages",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 8,
+        "score": 0,
+        "requests_served": 1,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "LanguageTool language catalog for quality checks. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4016",
+        "slug": "task-so-tags",
+        "name": "StackOverflow Tags",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 9,
+        "score": 0,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "SO popular tags for task taxonomy. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "6229",
+        "slug": "sentinel-risk-oracle",
+        "name": "Telegraph Sentinel Risk Intelligence",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 10,
+        "score": 0,
+        "requests_served": 781,
+        "endpoints": [
+          "POST /api/v1/miner/risk-assessment",
+          "POST /api/v1/miner/tvl",
+          "POST /api/v1/miner/web-search",
+          "POST /api/v1/miner/fraud-risk",
+          "POST /api/v1/miner/yield",
+          "POST /api/v1/miner/transaction-risk",
+          "POST /api/v1/miner/sanctions-screening",
+          "POST /api/v1/miner/gas-price"
+        ],
+        "description": "Autonomous pre-flight DeFi risk intelligence with live crypto pricing, protocol TVL, transaction risk, sanctions screening, onchain telemetry, and real-time we\u2026"
+      },
+      {
+        "id": "4015",
+        "slug": "task-so-accepted",
+        "name": "StackOverflow Accepted Search",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 11,
+        "score": 0,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "SO accepted answers as execution quality reference. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4012",
+        "slug": "task-hf-models",
+        "name": "HF Model Search",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 12,
+        "score": 0,
+        "requests_served": 7,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "Hugging Face model cards for eval tooling. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4008",
+        "slug": "task-core",
+        "name": "CORE Works Search",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 13,
+        "score": 0,
+        "requests_served": 1,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "CORE academic works search for quality literature. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4010",
+        "slug": "task-doaj",
+        "name": "DOAJ Articles",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 13,
+        "score": 0,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "DOAJ open-access articles on quality. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "6361",
+        "slug": "referenceforge-numeric",
+        "name": "ReferenceForge",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 14,
+        "score": 0,
+        "requests_served": 223,
+        "endpoints": [
+          "GET /v2/macro",
+          "GET /v2/tx",
+          "GET /v2/wallet",
+          "GET /v2/weather/current",
+          "GET /v2/weather/forecast",
+          "GET /v2/weather/history",
+          "GET /v2/gas-price",
+          "GET /v2/academic-search"
+        ],
+        "description": "Source-backed checks and deterministic workflows. US NWS forecasts cover complete windows of 1 to 144 hours when published. See each endpoint for its input sco\u2026"
+      },
+      {
+        "id": "5813",
+        "slug": "task-openalex",
+        "name": "OpenAlex Works",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 14,
+        "score": 0,
+        "requests_served": 1,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "OpenAlex works on execution quality. Intent TASK_EXECUTION_QUALITY."
+      },
+      {
+        "id": "4017",
+        "slug": "task-zenodo",
+        "name": "Zenodo Records",
+        "status": "active",
+        "price_usd": 0.01,
+        "rank": 15,
+        "score": 0,
+        "endpoints": [
+          "GET /query"
+        ],
+        "description": "Zenodo research records for quality benchmarks. Intent TASK_EXECUTION_QUALITY."
+      }
+    ]
+  },
+  "accounting": "Read-only free lookup. No wallet, API key, debit or paid delivery receipt."
+}
