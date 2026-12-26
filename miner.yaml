@@ -8,7 +8,7 @@ description: >-
   snapshot with a recall request, or an exact typed field list. Checks scope,
   lifecycle, relevance, ordering and tool arguments. Also checks explicit text
   constraints, tabular output, bounded JSON Schema 2020-12, list transformations,
-  arithmetic and time conversions.
+  arithmetic, time conversions and exact JSON values.
 base_url: https://tracejudge-hydra.vercel.app
 auth:
   type: none
@@ -26,7 +26,11 @@ endpoints:
       or a task such as 'Return the median of [2,3,9]'. For schema checks the task
       can be {"schema":{"type":"object","required":["status"]}}. Other examples include
       'Return CSV with header id,name and exactly 2 data rows.'
-      or 'Sort [3,1,2] in ascending order as a JSON array'. No open-ended prose grading.
+      or 'Sort [3,1,2] in ascending order as a JSON array'.
+      Other supported requests include 'Return a JSON array of exactly 3 distinct strings.',
+      'Return the exact JSON value {"ok":true}', 'Count the words in "red blue"' and
+      'Extract the field "item" from {"item":7} as JSON.' Send the task and result
+      unmodified. Open-ended prose grading is outside scope.
     intents: [TASK_EXECUTION_QUALITY_GENERAL]
     params:
       body:

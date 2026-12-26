@@ -1,0 +1,94 @@
+version: "1"
+kind: miner
+slug: tracejudge-hydramind
+protocol: generic
+name: TraceJudge
+description: >-
+  Score an agent's JSON output against a HydraMind call plan, an ordered memory
+  snapshot with a recall request, or an exact typed field list. Checks scope,
+  lifecycle, relevance, ordering and tool arguments. Also checks explicit text
+  constraints, tabular output, bounded JSON Schema 2020-12, list transformations,
+  arithmetic, time conversions and exact JSON values.
+base_url: https://tracejudge-hydra.vercel.app
+auth:
+  type: none
+endpoints:
+  - path: /judge
+    external_path: /judge
+    method: POST
+    description: >-
+      Grade the supplied result against the task. Send both as literal strings.
+      Supports {"calls":[{"name":"...","arguments":{...}}]}, {"recall":{"scope":"s","query":"q"},"rows":[]}
+      or "Return a JSON object with exactly these fields: id:string, count:integer".
+      Rows oldest first as [id,scope,status,trust,content,optional_entity_refs].
+      Results respectively contain ordered tool calls, ordered string IDs or a JSON object.
+      For plain text use semicolon-separated constraints such as 'Write exactly 5 words; include "blue"'
+      or a task such as 'Return the median of [2,3,9]'. For schema checks the task
+      can be {"schema":{"type":"object","required":["status"]}}. Other examples include
+      'Return CSV with header id,name and exactly 2 data rows.'
+      or 'Sort [3,1,2] in ascending order as a JSON array'.
+      Other supported requests include 'Return a JSON array of exactly 3 distinct strings.',
+      'Return the exact JSON value {"ok":true}', 'Count the words in "red blue"' and
+      'Extract the field "item" from {"item":7} as JSON.' Send the task and result
+      unmodified. Open-ended prose grading is outside scope.
+    intents: [TASK_EXECUTION_QUALITY_GENERAL]
+    params:
+      body:
+        required:
+          - name: task
+            type: string
+            description: Exact task text or serialized JSON rubric, up to 32768 characters.
+            intents: [TASK_EXECUTION_QUALITY_GENERAL]
+          - name: result
+            type: string
+            description: Agent output verbatim as a string, up to 32768 characters.
+            intents: [TASK_EXECUTION_QUALITY_GENERAL]
+semantics:
+  supported_intents: [TASK_EXECUTION_QUALITY_GENERAL]
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+intent_mapping:
+  TASK_EXECUTION_QUALITY_GENERAL:
+    endpoint: /judge
+    input:
+      task: {from: task, how: "Copy task literally including JSON punctuation."}
+      result: {from: result, how: "Copy result literally without correction."}
+    output:
+      verdict: {path: verdict}
+      reason: {path: reason}
+      score: {path: score}
+limitations:
+  - code: MAX_BODY_SIZE
+    message: Maximum request size is 65536 bytes.
+    property: size_bytes
+    value_bytes: 65536
+    operator: lte
+input_schema:
+  type: object
+  required: [task, result]
+  additionalProperties: false
+  properties:
+    task:
+      type: string
+      maxLength: 32768
+      description: A checkable task such as "Return the median of [4,12,9]."
+      examples: ["Return the median of [4,12,9]."]
+    result:
+      type: string
+      maxLength: 32768
+      description: The unedited answer, for example "9".
+      examples: ["9"]
+output_schema:
+  type: object
+  required: [verdict, reason, score]
+  properties:
+    verdict:
+      type: string
+      enum: [satisfies, partially_satisfies, fails]
+    reason:
+      type: string
+    score:
+      type: number
+      minimum: 0
+      maximum: 10

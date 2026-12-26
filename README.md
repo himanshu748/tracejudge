@@ -1,8 +1,14 @@
-# TraceJudge 0.5.0
+# TraceJudge 0.6.0
 
-[Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v3.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
+[Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v6.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
 
 A specialist Miner for [Mission 10, Model Economy](https://github.com/telegraphprotocol/bounties/issues/198). Given a task and an agent's reported result, check whether a typed plan, memory lookup or explicit constraint was met. No model calls, network clients, database, API key or wallet are required. A submitted trace is evidence supplied by the caller. The service cannot attest that an action actually ran.
+
+## New in 0.6.0
+
+TraceJudge now checks exact JSON values, one-field extraction, fixed-length arrays, verbatim strings and counts over quoted input. Try `Return a JSON array of exactly 3 distinct strings.` with `["A","B","A"]`. The duplicate violates uniqueness. A JSON boolean is distinct from a number, so `false` cannot stand in for `0`. Word counts split on whitespace, character counts use Unicode code points and line counts use Python splitlines. Integers in typed arrays must be integer literals.
+
+Run `python -m unittest test_exact_tasks` for 16 positive/negative pairs and seven abstentions. Missing reference fields, conflicting keys and unrecognized qualifiers stay outside the supported grammar. A 422 counts as unanswered in network validation. No claim of network activation or judgment accuracy on general prose is made.
 
 ## New in 0.5.0
 

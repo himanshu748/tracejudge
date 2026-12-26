@@ -12,4 +12,4 @@ class handler(Handler):
         super().do_POST()
 
     def do_GET(self):
-        self.reply(200, {'service':'TraceJudge','version':'0.5.0','method':'POST /judge'})
+        self.reply(200, {'service':'TraceJudge','version':'0.6.0','method':'POST /judge'})
