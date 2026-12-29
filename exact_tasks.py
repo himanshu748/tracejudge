@@ -21,6 +21,24 @@ def equal(a, b):
     return a == b
 
 
+def resolve_pointer(path, value, invalid):
+    """Resolve an RFC 6901 string pointer. Never guess missing values."""
+    if not path:
+        return value
+    if not path.startswith('/') or re.search(r'~(?![01])', path):
+        raise invalid('Invalid JSON Pointer')
+    for raw in path[1:].split('/'):
+        token = raw.replace('~1', '/').replace('~0', '~')
+        if isinstance(value, dict) and token in value:
+            value = value[token]
+        elif (isinstance(value, list) and len(token) <= len(str(len(value)))
+              and re.fullmatch(r'0|[1-9][0-9]*', token) and int(token) < len(value)):
+            value = value[int(token)]
+        else:
+            raise invalid('JSON Pointer does not resolve in the supplied document')
+    return value
+
+
 def grade(task, result, strict, invalid, answer):
     """Return None only when the original grammar should be tried."""
     s = re.sub(r'(?i)^please +', '', task.strip())
@@ -51,7 +69,12 @@ def grade(task, result, strict, invalid, answer):
     literal = match(rf'{VERB} (?:exactly the|the exact) JSON value:? +(.+)')
     field = match(rf'extract (?:the )?(?:field|key) ({QUOTED}) from (\{{.*\}}) as JSON[.]?')
     array = match(rf'{VERB} a JSON array of exactly ([1-9][0-9]{{0,2}}) (?:(distinct|unique) )?(string|integer|boolean|object|array)s[.]?')
-    if literal:
+    if match(r'extract JSON Pointer\b.*'):
+        pointer = match(rf'extract JSON Pointer ({QUOTED}) from (.+) as JSON[.]?')
+        if not pointer:
+            raise invalid('Expected a quoted JSON Pointer and a JSON document followed by as JSON')
+        expected = resolve_pointer(read(pointer[1]), read(pointer[2]), invalid)
+    elif literal:
         raw = literal[1].rstrip()
         expected = read(raw.removesuffix('.'))
     elif field:

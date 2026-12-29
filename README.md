@@ -4,6 +4,22 @@
 
 A specialist Miner for [Mission 10, Model Economy](https://github.com/telegraphprotocol/bounties/issues/198). Given a task and an agent's reported result, check whether a typed plan, memory lookup or explicit constraint was met. No model calls, network clients, database, API key or wallet are required. A submitted trace is evidence supplied by the caller. The service cannot attest that an action actually ran.
 
+## Nested JSON extraction (local review)
+
+Try `Extract JSON Pointer "/bins/1/fruit" from {"bins":[{"fruit":"fig"},{"fruit":"lime"}]} as JSON.`
+The result string must contain JSON. The JSON string `"lime"` earns 10, while `"fig"` and unquoted `lime` earn 0.
+Use a quoted [RFC 6901](https://www.rfc-editor.org/rfc/rfc6901.html) pointer. The empty pointer selects the whole document.
+Use zero-based array indexes without leading zeros. Escape slash as `~1` and tilde as `~0` in keys.
+Existing field and key requests still use literal names.
+
+A malformed source, duplicate source key, unresolved path, URI fragment or extra instruction returns HTTP 422.
+A malformed result for a resolved pointer fails. Existing exact JSON comparison and input limits apply.
+This checks the submitted value only and cannot establish how it was obtained.
+
+Run `python3 test_pointer.py` offline with dependencies installed. It sends the same 31 fictional cases to
+both HTTP handlers on ephemeral loopback ports and prints JSON with expected and observed outcomes.
+Exit status 1 indicates at least one mismatch.
+
 ## New in 0.6.0
 
 TraceJudge now checks exact JSON values, one-field extraction, fixed-length arrays, verbatim strings and counts over quoted input. Try `Return a JSON array of exactly 3 distinct strings.` with `["A","B","A"]`. The duplicate violates uniqueness. A JSON boolean is distinct from a number, so `false` cannot stand in for `0`. Word counts split on whitespace, character counts use Unicode code points and line counts use Python splitlines. Integers in typed arrays must be integer literals.
