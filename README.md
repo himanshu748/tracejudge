@@ -106,7 +106,18 @@ Rows are oldest first, with unique decimal ID strings, scope, status, trust in [
 
 Tool checks cover all eight signatures in tools.json. The contract requires strict input types, bounded argument sizes and decimal string IDs. It checks retry payload consistency within a plan. It does not run tools, mutate state, validate return values for every tool, infer fact truth, or reconstruct actual graph changes. Numeric and textual comparisons are literal. Words split on whitespace, lines use splitlines, bullets start with -, * or • plus whitespace, and characters count Unicode code points. Common inconsistent bounds are rejected. No general constraint solver is present.
 
-A passing result returns satisfies, a partial result partially_satisfies and failure fails, with reason and numeric score 0–10. Errors in a candidate JSON result count as a failure for a valid structured task. Malformed outer JSON returns 400. Unsupported tasks or invalid reference rubrics return 422. The latter is intentional abstention and counts against network validation. A general request like “Review whether this travel plan meets my needs” is outside scope. This is a narrow deterministic checker. The local HTTP harness lacks production TLS, auth, rate limiting and availability controls.
+A passing result returns satisfies, a partial result partially_satisfies and failure fails, with reason and numeric score 0–10. Errors in a candidate JSON result count as a failure for a valid structured task. Malformed outer JSON returns 400. Unsupported tasks or invalid reference rubrics return 422. The latter is intentional abstention and counts against network validation. A general request like “Review whether this travel plan meets my needs” is outside scope. This is a narrow deterministic checker.
+
+### Compound objective rubrics (local development candidate)
+
+A caller can supply a JSON rubric as the `task` string when one result must satisfy several independently checkable requirements. Each criterion has a unique `id`, an existing supported single-task `task`, and an integer `weight` (1–100). Up to 12 criteria are evaluated against the same result. For example:
+
+```json
+{"rubric":[{"id":"fields","task":"Return a JSON object with exactly these fields: item:string, count:integer","weight":1},{"id":"exact","task":"Return the exact JSON value {\"item\":\"mango\",\"count\":2}","weight":3}]}
+```
+
+The result with both exact values is `satisfies` and 10 points. If the field types are correct but the exact value differs, it is `partially_satisfies` and 2.5 points. An unsupported criterion invalidates the whole reference rubric rather than silently removing a difficult criterion. Nested rubrics are not supported. No external model, credentials, tool execution, task retention or hidden validation data is used. This is a private source candidate until deployed; the published v7 manifest remains unchanged and no platform validation is claimed. Run `python -m unittest -v test_rubric`.
+ The local HTTP harness lacks production TLS, auth, rate limiting and availability controls.
 
 ## Additional checks
 

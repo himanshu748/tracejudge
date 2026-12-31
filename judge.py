@@ -240,6 +240,59 @@ def judge(request):
     check(isinstance(request,dict) and set(request)=={'task','result'} and
           all(isinstance(s,str) and len(s)<=32768 for s in request.values()),
           "Expected task and result strings")
+    task = request['task'].strip()
+    if re.match(r'^\{\s*"rubric"\s*:', task):
+        return grade_rubric(strict(task), request['result'])
+    return judge_single(request)
+
+
+def grade_rubric(spec, result):
+    """Grade a caller-supplied bounded list of independently checkable criteria.
+
+    An unsupported or ambiguous criterion invalidates the whole rubric, rather
+    than quietly dropping its weight or inferring a subjective judgment.
+    """
+    check(isinstance(spec, dict) and set(spec) == {'rubric'}, "Expected a rubric-only reference object")
+    criteria = spec['rubric']
+    check(isinstance(criteria, list) and 1 <= len(criteria) <= 12, "Expected 1 to 12 rubric criteria")
+    ids = set()
+    for criterion in criteria:
+        check(isinstance(criterion, dict) and set(criterion) == {'id','task','weight'},
+              "Each criterion needs id, task and weight")
+        cid, task, weight = criterion['id'], criterion['task'], criterion['weight']
+        check(isinstance(cid, str) and re.fullmatch(r'[A-Za-z0-9_-]{1,64}', cid) and cid not in ids,
+              "Criterion IDs must be distinct and bounded")
+        check(isinstance(task, str) and task.strip() and len(task) <= 8192,
+              "Criterion task must be nonempty and at most 8192 characters")
+        check(type(weight) is int and 1 <= weight <= 100, "Criterion weight must be an integer from 1 to 100")
+        ids.add(cid)
+    weighted_score = 0.0
+    weight_sum = 0
+    unmatched = []
+    all_failed = True
+    for criterion in criteria:
+        # Deliberately call only the original single-task engine. Nested rubrics
+        # are unsupported and therefore cannot multiply work or evade bounds.
+        try:
+            outcome = judge_single({'task':criterion['task'], 'result':result})
+        except Invalid as exc:
+            raise Invalid("Unsupported criterion: " + criterion['id']) from exc
+        weight = criterion['weight']
+        weighted_score += weight * outcome['score']
+        weight_sum += weight
+        if outcome['verdict'] != 'fails':
+            all_failed = False
+        if outcome['verdict'] != 'satisfies':
+            unmatched.append(criterion['id'])
+    if not unmatched:
+        return answer(2, "All supplied rubric criteria match")
+    if all_failed:
+        return answer(0, "No supplied rubric criterion was satisfied", 0)
+    return answer(1, "Incomplete criteria: " + ", ".join(unmatched), weighted_score / weight_sum)
+
+
+def judge_single(request):
+    """Evaluate one criterion without recursively interpreting rubric envelopes."""
     objective = objective_tasks.grade(request["task"], request["result"], strict, Invalid, answer)
     if objective is not None:
         return objective
