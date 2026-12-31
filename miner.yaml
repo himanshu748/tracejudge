@@ -8,7 +8,9 @@ description: >-
   snapshot with a recall request, or an exact typed field list. Checks scope,
   lifecycle, relevance, ordering and tool arguments. Also checks explicit text
   constraints, tabular output, bounded JSON Schema 2020-12, list transformations,
-  arithmetic, time conversions and exact JSON values.
+  arithmetic, time conversions, exact JSON values and literal record operations.
+  Also verifies ordered caller-supplied generic workflow outputs, without
+  authenticating execution.
 base_url: https://tracejudge-hydra.vercel.app
 auth:
   type: none
@@ -30,7 +32,11 @@ endpoints:
       Other supported requests include 'Return a JSON array of exactly 3 distinct strings.',
       'Return the exact JSON value {"ok":true}', 'Count the words in "red blue"' and
       'Extract the field "item" from {"item":7} as JSON.' Send the task and result
-      unmodified. Open-ended prose grading is outside scope.
+      unmodified. Supports {"workflow":[{"id":"extract","expected":[1,2]}]}
+      with result [{"id":"extract","status":"complete","output":[1,2]}].
+      The workflow cannot attest actual execution. Also supports explicit data
+      operations, for example 'Count records in [{"ready":true},{"ready":false}]
+      where "ready" equals true.' Open-ended prose grading is outside scope.
     intents: [TASK_EXECUTION_QUALITY_GENERAL]
     params:
       body:

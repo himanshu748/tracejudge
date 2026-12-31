@@ -1,7 +1,8 @@
-"""TraceJudge 0.6.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
+"""TraceJudge 0.7.0. Offline provider for TASK_EXECUTION_QUALITY_GENERAL."""
 import json
 import math
 import exact_tasks
+import objective_tasks
 from pathlib import Path
 import re
 
@@ -239,6 +240,9 @@ def judge(request):
     check(isinstance(request,dict) and set(request)=={'task','result'} and
           all(isinstance(s,str) and len(s)<=32768 for s in request.values()),
           "Expected task and result strings")
+    objective = objective_tasks.grade(request["task"], request["result"], strict, Invalid, answer)
+    if objective is not None:
+        return objective
     literal = exact_tasks.grade(request["task"], request["result"], strict, Invalid, answer)
     if literal is not None:
         return literal

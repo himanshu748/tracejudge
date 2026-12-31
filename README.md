@@ -1,8 +1,26 @@
-# TraceJudge 0.6.0
+# TraceJudge 0.7.0
 
-[Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v6.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
+[Try the live demo](https://tracejudge-hydra.vercel.app) · [Miner manifest](https://tracejudge-hydra.vercel.app/tracejudge-v7.yaml) · [13-step transcript](walkthrough.txt) · [Telegraph MCP evidence](discovery/telegraph_intent.json)
 
 A specialist Miner for [Mission 10, Model Economy](https://github.com/telegraphprotocol/bounties/issues/198). Given a task and an agent's reported result, check whether a typed plan, memory lookup or explicit constraint was met. No model calls, network clients, database, API key or wallet are required. A submitted trace is evidence supplied by the caller. The service cannot attest that an action actually ran.
+
+## New in 0.7.0 — objective workflow and data operations
+
+This release adds a generic caller-supplied ordered workflow evidence profile as well as explicit JSON pointer extraction, field projection, typed record filtering and counting, stable record sorting, exact numeric field aggregation, and literal text transformations. Data operations work entirely on source operands embedded in the task. There is no file access, model invocation, tool execution or network lookup in the judge. Generic workflow evidence is self-reported; matching an explicit output does **not** authenticate a performed action.
+
+Try the **Records** or **Workflow** tabs in the demo. The deterministic workflow rubric `{"workflow":[{"id":"extract","expected":[1,2]},{"id":"sum","expected":3}]}` expects a JSON array of objects, each with exactly `id`, `status` (`complete`) and `output`, in the specified order. Full correct output earns 10, a matching proper prefix earns proportional credit, and a wrong/missing ID, additional step, wrong status or incorrect output is a non-pass. The task must include 1–32 distinct steps.
+
+Example full natural-language requests:
+
+- `Extract the JSON pointer "/x/1/name" from {"x":[{},{"name":"Pune"}]} as JSON.` → `"Pune"` (RFC 6901 slash/tilde escapes, explicit pointer, 16 segments maximum).
+- `Filter records [{"id":"A","ready":true},{"id":"B","ready":1}] where "ready" equals true as a JSON array.` → `[{"id":"A","ready":true}]` (JSON booleans are distinct from numbers).
+- `Return the mean of the field "qty" in records [{"qty":1},{"qty":2},{"qty":2}].` → `5/3` (exact rational, no silent rounding).
+- `Sort records [{"id":"A","qty":2},{"id":"B","qty":1}] by "qty" in ascending order as a JSON array.` → `[{"id":"B","qty":1},{"id":"A","qty":2}]` (ties preserve source order; only consistently numeric or textual fields).
+- `Split the string "a,,b," on "," as a JSON array.` → `["a","","b",""]` (literal delimiter, empty fields retained).
+
+Records are bounded to 128 rows and nested collections to 256 entries; numbers are bounded in precision and scale. All required source fields must exist. A malformed reference, contradictory or unknown instruction, unsupported subjective task, or request to attest real-world execution returns 422; it is not silently scored. Invalid candidate outputs for supported tasks fail. The compatibility and accuracy claims are limited to the explicitly supported grammar.
+
+Reproduce with `python -m unittest -v test_objective_tasks` and `python -m unittest -q`. On 19 synthetic task pairs (38 candidate outputs), 0.6.0 abstained on all; 0.7.0 makes 38 correct decisions. The 15 out-of-scope fixtures still abstain. Also exercised: 160 seeded record outcomes, generic workflow pass/partial/fail, and loopback HTTP consistency. These are original development fixtures, not withheld Telegraph validation inputs, and do not imply live qualification or a network ranking. This release is unregistered until independent platform approval. The historical versioned v6 manifest is preserved unchanged.
 
 ## New in 0.6.0
 
